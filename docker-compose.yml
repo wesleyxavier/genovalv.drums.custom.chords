@@ -1,0 +1,24 @@
+services:
+  app:
+    build: .
+    image: genovalv-drums-custom-chords:latest
+    working_dir: /app
+    ports:
+      - "8000:8000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - LLM_API_URL=${LLM_API_URL:-http://host.docker.internal:11435/v1/chat/completions}
+    volumes:
+      - .:/app
+      - model_cache:/root/.cache
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+volumes:
+  model_cache:

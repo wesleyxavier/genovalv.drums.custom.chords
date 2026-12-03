@@ -20,7 +20,7 @@
 - **Fora do escopo (não fazer):**
   - Autenticação/cadastro de usuários, multi-tenant e billing.
   - Leitura de PDF de cifra (Fase 2), OCR, player web/frontend ou Redis/Celery.
-  - Execução via Docker ou reescrita de modelos ML em outra linguagem.
+  - Reescrita de modelos ML em outra linguagem. (Execução local ou em **container Docker único com GPU e volumes locais** é suportada.)
 
 ## 3. Regras Globais & Invariantes Técnicos
 - **Regras de negócio transversais:**

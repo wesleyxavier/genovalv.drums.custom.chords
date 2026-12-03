@@ -1,0 +1,10 @@
+.git
+.venv
+venv
+worktrees
+work
+out
+db.sqlite3
+__pycache__
+*.pyc
+graphify-out

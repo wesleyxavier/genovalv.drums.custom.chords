@@ -110,6 +110,8 @@ python manage.py migrate
 
 ## Como executar
 
+### Local (`.venv`)
+
 Suba a API e o worker sequencial em terminais separados:
 
 ```powershell
@@ -119,6 +121,16 @@ Suba a API e o worker sequencial em terminais separados:
 # Terminal 2 — Worker sequencial único (protege VRAM da GPU)
 .\.venv\Scripts\python.exe manage.py runworker
 ```
+
+### Docker Compose único (GPU + volumes na raiz)
+
+```powershell
+docker compose build
+docker compose run --rm --service-ports app python manage.py runserver 0.0.0.0:8000
+docker compose run --rm app python manage.py runworker
+```
+
+O `docker-compose.yml` monta `.:/app` (persistindo `work/`, `out/` e `db.sqlite3` na mesma pasta do projeto), usa `gpus: all` e aponta `LLM_API_URL` para `http://host.docker.internal:11435/v1/chat/completions`.
 
 Opções do worker:
 
@@ -218,6 +230,9 @@ As suítes atuais executam offline usando dublês em memória para os adaptadore
 
 # Testes de integração (endpoints DRF + repository SQLite)
 .\.venv\Scripts\python.exe manage.py test tests.integration -v 2
+
+# Teste E2E real com playlist (no container GPU)
+docker compose run --rm -e RUN_REAL_E2E=1 -e TEST_LLM_MODEL=qwen3.6 -e "TEST_PLAYLIST_URL=<URL>" app python manage.py test tests.integration.test_real_playlist_e2e -v 2
 ```
 
 ---

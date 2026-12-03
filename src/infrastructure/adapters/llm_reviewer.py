@@ -9,7 +9,7 @@ from src.domain.entities import LlmModel
 class LlamaCppReviewer:
     _MODEL_NAMES = {
         LlmModel.GEMMA: "gemma-4-12b-it-qat-q4_0",
-        LlmModel.QWEN36: "qwen3.6",
+        LlmModel.QWEN36: "Qwen3.6-35B-A3B-UD",
     }
 
     def __init__(self, llm_url: str = "http://localhost:11435/v1/chat/completions", timeout_s: float = 30.0) -> None:

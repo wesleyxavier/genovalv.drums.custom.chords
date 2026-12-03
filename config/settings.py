@@ -10,6 +10,7 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/6.1/ref/settings/
 """
 
+import os
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -25,7 +26,7 @@ SECRET_KEY = 'django-insecure-%dt=g4&!uika&t$=6^+(6qvuo4w476w$3dpv=xvyd=jf6-n_7d
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -42,7 +43,7 @@ INSTALLED_APPS = [
     'src.interfaces.apps.InterfacesConfig',
 ]
 
-LLM_API_URL = 'http://localhost:11435/v1/chat/completions'
+LLM_API_URL = os.environ.get('LLM_API_URL', 'http://localhost:11435/v1/chat/completions')
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',

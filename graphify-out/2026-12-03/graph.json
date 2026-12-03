@@ -9,8 +9,8 @@
       "source_file": "config/__init__.py",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_config_init_py",
-      "community": 25,
+      "id": "config_init",
+      "community": 39,
       "norm_label": "__init__.py"
     },
     {
@@ -19,8 +19,8 @@
       "source_file": "config/asgi.py",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_config_asgi_py",
-      "community": 22,
+      "id": "config_asgi",
+      "community": 37,
       "norm_label": "asgi.py"
     },
     {
@@ -29,8 +29,8 @@
       "source_file": "config/asgi.py",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_config_asgi_rationale_1",
-      "community": 22,
+      "id": "config_asgi_rationale_1",
+      "community": 37,
       "norm_label": "asgi config for config project.  it exposes the asgi callable as a module-leve"
     },
     {
@@ -79,8 +79,8 @@
       "source_file": "config/wsgi.py",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_config_wsgi_py",
-      "community": 23,
+      "id": "config_wsgi",
+      "community": 38,
       "norm_label": "wsgi.py"
     },
     {
@@ -89,8 +89,8 @@
       "source_file": "config/wsgi.py",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_config_wsgi_rationale_1",
-      "community": 23,
+      "id": "config_wsgi_rationale_1",
+      "community": 38,
       "norm_label": "wsgi config for config project.  it exposes the wsgi callable as a module-leve"
     },
     {
@@ -99,8 +99,8 @@
       "source_file": "manage.py",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_manage_py",
-      "community": 19,
+      "id": "manage",
+      "community": 25,
       "norm_label": "manage.py"
     },
     {
@@ -109,8 +109,8 @@
       "source_file": "manage.py",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_manage_main",
-      "community": 19,
+      "id": "manage_main",
+      "community": 25,
       "norm_label": "main()"
     },
     {
@@ -119,8 +119,8 @@
       "source_file": "manage.py",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_manage_rationale_8",
-      "community": 19,
+      "id": "manage_rationale_8",
+      "community": 25,
       "norm_label": "run administrative tasks."
     },
     {
@@ -500,7 +500,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_application_pipeline_base",
-      "community": 1,
+      "community": 35,
       "norm_label": "base.py"
     },
     {
@@ -680,7 +680,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_application_pipeline_cifra_handlers",
-      "community": 1,
+      "community": 35,
       "norm_label": "cifra_handlers.py"
     },
     {
@@ -830,7 +830,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_application_ports",
-      "community": 2,
+      "community": 35,
       "norm_label": "ports.py"
     },
     {
@@ -840,7 +840,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository",
-      "community": 2,
+      "community": 7,
       "norm_label": "jobrepository"
     },
     {
@@ -860,7 +860,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository_save",
-      "community": 2,
+      "community": 7,
       "norm_label": ".save()"
     },
     {
@@ -870,7 +870,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository_get_by_id",
-      "community": 2,
+      "community": 7,
       "norm_label": ".get_by_id()"
     },
     {
@@ -880,7 +880,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository_list_jobs",
-      "community": 2,
+      "community": 7,
       "norm_label": ".list_jobs()"
     },
     {
@@ -890,7 +890,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository_next_pending",
-      "community": 2,
+      "community": 7,
       "norm_label": ".next_pending()"
     },
     {
@@ -900,7 +900,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository_list_running",
-      "community": 2,
+      "community": 7,
       "norm_label": ".list_running()"
     },
     {
@@ -910,7 +910,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "src_application_ports_trackrepository",
-      "community": 2,
+      "community": 7,
       "norm_label": "trackrepository"
     },
     {
@@ -950,7 +950,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "src_application_ports_pathvalidator",
-      "community": 2,
+      "community": 35,
       "norm_label": "pathvalidator"
     },
     {
@@ -960,7 +960,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "src_application_ports_pathvalidator_exists",
-      "community": 2,
+      "community": 35,
       "norm_label": ".exists()"
     },
     {
@@ -970,7 +970,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "src_application_ports_pathvalidator_is_dir",
-      "community": 2,
+      "community": 35,
       "norm_label": ".is_dir()"
     },
     {
@@ -980,7 +980,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "src_application_ports_pathvalidator_is_file",
-      "community": 2,
+      "community": 35,
       "norm_label": ".is_file()"
     },
     {
@@ -990,7 +990,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "src_application_ports_preflightchecker",
-      "community": 2,
+      "community": 35,
       "norm_label": "preflightchecker"
     },
     {
@@ -1000,7 +1000,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "src_application_ports_preflightchecker_check",
-      "community": 2,
+      "community": 35,
       "norm_label": ".check()"
     },
     {
@@ -1010,7 +1010,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "src_application_ports_playlistdownloader",
-      "community": 2,
+      "community": 35,
       "norm_label": "playlistdownloader"
     },
     {
@@ -1070,7 +1070,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "src_application_ports_lyricstranscriber_transcribe",
-      "community": 17,
+      "community": 35,
       "norm_label": ".transcribe()"
     },
     {
@@ -1090,7 +1090,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "src_application_ports_beattracker_analyze",
-      "community": 17,
+      "community": 35,
       "norm_label": ".analyze()"
     },
     {
@@ -1130,7 +1130,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "src_application_ports_llmreviewer",
-      "community": 1,
+      "community": 35,
       "norm_label": "llmreviewer"
     },
     {
@@ -1140,7 +1140,7 @@
       "source_location": "L69",
       "_origin": "ast",
       "id": "src_application_ports_llmreviewer_review",
-      "community": 1,
+      "community": 35,
       "norm_label": ".review()"
     },
     {
@@ -1260,7 +1260,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_application_use_cases_init",
-      "community": 2,
+      "community": 7,
       "norm_label": "__init__.py"
     },
     {
@@ -1290,7 +1290,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "src_application_use_cases_download_artifact_downloadartifactusecase_init",
-      "community": 2,
+      "community": 17,
       "norm_label": ".__init__()"
     },
     {
@@ -1320,7 +1320,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_application_use_cases_query_jobs",
-      "community": 2,
+      "community": 7,
       "norm_label": "query_jobs.py"
     },
     {
@@ -1330,7 +1330,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "src_application_use_cases_query_jobs_getjobhistoryusecase",
-      "community": 2,
+      "community": 7,
       "norm_label": "getjobhistoryusecase"
     },
     {
@@ -1340,7 +1340,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "src_application_use_cases_query_jobs_getjobhistoryusecase_init",
-      "community": 2,
+      "community": 7,
       "norm_label": ".__init__()"
     },
     {
@@ -1350,7 +1350,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "src_application_use_cases_query_jobs_getjobhistoryusecase_execute",
-      "community": 2,
+      "community": 7,
       "norm_label": ".execute()"
     },
     {
@@ -1360,7 +1360,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "src_application_use_cases_query_jobs_getjobdetailusecase",
-      "community": 2,
+      "community": 7,
       "norm_label": "getjobdetailusecase"
     },
     {
@@ -1370,7 +1370,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "src_application_use_cases_query_jobs_getjobdetailusecase_init",
-      "community": 2,
+      "community": 7,
       "norm_label": ".__init__()"
     },
     {
@@ -1380,7 +1380,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "src_application_use_cases_query_jobs_getjobdetailusecase_execute",
-      "community": 2,
+      "community": 7,
       "norm_label": ".execute()"
     },
     {
@@ -1390,7 +1390,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker",
-      "community": 2,
+      "community": 7,
       "norm_label": "run_worker.py"
     },
     {
@@ -1400,7 +1400,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase",
-      "community": 2,
+      "community": 7,
       "norm_label": "runworkerusecase"
     },
     {
@@ -1410,7 +1410,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_init",
-      "community": 2,
+      "community": 7,
       "norm_label": ".__init__()"
     },
     {
@@ -1420,7 +1420,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_recover_stale_jobs",
-      "community": 2,
+      "community": 7,
       "norm_label": ".recover_stale_jobs()"
     },
     {
@@ -1430,7 +1430,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_process_next",
-      "community": 2,
+      "community": 7,
       "norm_label": ".process_next()"
     },
     {
@@ -1440,7 +1440,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_process_track",
-      "community": 36,
+      "community": 7,
       "norm_label": "._process_track()"
     },
     {
@@ -1450,7 +1450,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_py_path",
-      "community": 36,
+      "community": 7,
       "norm_label": "path"
     },
     {
@@ -1460,7 +1460,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_py_any",
-      "community": 36,
+      "community": 7,
       "norm_label": "any"
     },
     {
@@ -1470,7 +1470,7 @@
       "source_location": "L88",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_build_context",
-      "community": 36,
+      "community": 7,
       "norm_label": "._build_context()"
     },
     {
@@ -1480,7 +1480,7 @@
       "source_location": "L107",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_mark_track_completed",
-      "community": 36,
+      "community": 7,
       "norm_label": "._mark_track_completed()"
     },
     {
@@ -1490,7 +1490,7 @@
       "source_location": "L117",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_mark_track_failed",
-      "community": 36,
+      "community": 7,
       "norm_label": "._mark_track_failed()"
     },
     {
@@ -1500,7 +1500,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "exception",
-      "community": 36,
+      "community": 7,
       "norm_label": "exception"
     },
     {
@@ -1510,7 +1510,7 @@
       "source_location": "L124",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_resolve_targets",
-      "community": 36,
+      "community": 7,
       "norm_label": "._resolve_targets()"
     },
     {
@@ -1520,7 +1520,7 @@
       "source_location": "L140",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_append_playlist_targets",
-      "community": 36,
+      "community": 7,
       "norm_label": "._append_playlist_targets()"
     },
     {
@@ -1530,7 +1530,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_application_use_cases_submit_job",
-      "community": 2,
+      "community": 1,
       "norm_label": "submit_job.py"
     },
     {
@@ -1550,7 +1550,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "src_application_use_cases_submit_job_submitjobusecase_init",
-      "community": 2,
+      "community": 35,
       "norm_label": ".__init__()"
     },
     {
@@ -1597,17 +1597,77 @@
       "label": "find_bar_for_time()",
       "file_type": "code",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L25",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "src_domain_cifra_find_bar_for_time",
       "community": 1,
       "norm_label": "find_bar_for_time()"
     },
     {
+      "label": "_wrap_text()",
+      "file_type": "code",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "src_domain_cifra_wrap_text",
+      "community": 1,
+      "norm_label": "_wrap_text()"
+    },
+    {
+      "label": "_split_long_segment()",
+      "file_type": "code",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "src_domain_cifra_split_long_segment",
+      "community": 1,
+      "norm_label": "_split_long_segment()"
+    },
+    {
+      "label": "_word_col_map()",
+      "file_type": "code",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L68",
+      "_origin": "ast",
+      "id": "src_domain_cifra_word_col_map",
+      "community": 1,
+      "norm_label": "_word_col_map()"
+    },
+    {
+      "label": "_resolve_col()",
+      "file_type": "code",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L81",
+      "_origin": "ast",
+      "id": "src_domain_cifra_resolve_col",
+      "community": 1,
+      "norm_label": "_resolve_col()"
+    },
+    {
+      "label": "_build_annotation_line()",
+      "file_type": "code",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L93",
+      "_origin": "ast",
+      "id": "src_domain_cifra_build_annotation_line",
+      "community": 1,
+      "norm_label": "_build_annotation_line()"
+    },
+    {
+      "label": "_codes_in_window()",
+      "file_type": "code",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L124",
+      "_origin": "ast",
+      "id": "src_domain_cifra_codes_in_window",
+      "community": 1,
+      "norm_label": "_codes_in_window()"
+    },
+    {
       "label": "build_deterministic_cifra()",
       "file_type": "code",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L34",
+      "source_location": "L132",
       "_origin": "ast",
       "id": "src_domain_cifra_build_deterministic_cifra",
       "community": 1,
@@ -1617,7 +1677,7 @@
       "label": "extract_drum_codes()",
       "file_type": "code",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L59",
+      "source_location": "L167",
       "_origin": "ast",
       "id": "src_domain_cifra_extract_drum_codes",
       "community": 1,
@@ -1627,7 +1687,7 @@
       "label": "is_valid_llm_review()",
       "file_type": "code",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L63",
+      "source_location": "L171",
       "_origin": "ast",
       "id": "src_domain_cifra_is_valid_llm_review",
       "community": 1,
@@ -1680,7 +1740,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "src_domain_entities_sourcetype",
-      "community": 7,
+      "community": 1,
       "norm_label": "sourcetype"
     },
     {
@@ -1690,7 +1750,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "src_domain_entities_llmmodel",
-      "community": 1,
+      "community": 35,
       "norm_label": "llmmodel"
     },
     {
@@ -1720,7 +1780,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "src_domain_entities_bar",
-      "community": 1,
+      "community": 35,
       "norm_label": "bar"
     },
     {
@@ -1730,7 +1790,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "src_domain_entities_drumevent",
-      "community": 1,
+      "community": 35,
       "norm_label": "drumevent"
     },
     {
@@ -1750,7 +1810,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "src_domain_entities_lyricword",
-      "community": 35,
+      "community": 1,
       "norm_label": "lyricword"
     },
     {
@@ -1760,7 +1820,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "src_domain_entities_lyricsegment",
-      "community": 1,
+      "community": 35,
       "norm_label": "lyricsegment"
     },
     {
@@ -1780,7 +1840,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "src_domain_entities_processingjob",
-      "community": 2,
+      "community": 7,
       "norm_label": "processingjob"
     },
     {
@@ -1810,7 +1870,7 @@
       "source_location": "L117",
       "_origin": "ast",
       "id": "src_domain_entities_processingjob_start",
-      "community": 2,
+      "community": 7,
       "norm_label": ".start()"
     },
     {
@@ -1820,7 +1880,7 @@
       "source_location": "L120",
       "_origin": "ast",
       "id": "src_domain_entities_processingjob_complete",
-      "community": 2,
+      "community": 7,
       "norm_label": ".complete()"
     },
     {
@@ -1830,7 +1890,7 @@
       "source_location": "L123",
       "_origin": "ast",
       "id": "src_domain_entities_processingjob_fail",
-      "community": 2,
+      "community": 7,
       "norm_label": ".fail()"
     },
     {
@@ -1840,7 +1900,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_domain_exceptions",
-      "community": 2,
+      "community": 1,
       "norm_label": "exceptions.py"
     },
     {
@@ -1850,7 +1910,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_domain_exceptions_domainvalidationerror",
-      "community": 2,
+      "community": 1,
       "norm_label": "domainvalidationerror"
     },
     {
@@ -1880,7 +1940,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "src_domain_exceptions_rationale_2",
-      "community": 2,
+      "community": 1,
       "norm_label": "raised when input data violates domain rules."
     },
     {
@@ -2210,7 +2270,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "src_domain_submission_sanitize_folder_name",
-      "community": 36,
+      "community": 7,
       "norm_label": "sanitize_folder_name()"
     },
     {
@@ -2220,7 +2280,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_domain_submission_normalize_bitrate",
-      "community": 38,
+      "community": 36,
       "norm_label": "normalize_bitrate()"
     },
     {
@@ -2260,7 +2320,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_init",
-      "community": 1,
+      "community": 36,
       "norm_label": "__init__.py"
     },
     {
@@ -2280,7 +2340,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_beat_tracker_librosabeattracker",
-      "community": 1,
+      "community": 7,
       "norm_label": "librosabeattracker"
     },
     {
@@ -2290,7 +2350,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_beat_tracker_librosabeattracker_analyze",
-      "community": 1,
+      "community": 7,
       "norm_label": ".analyze()"
     },
     {
@@ -2300,7 +2360,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_beat_tracker_py_path",
-      "community": 1,
+      "community": 7,
       "norm_label": "path"
     },
     {
@@ -2390,7 +2450,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_drum_detector",
-      "community": 1,
+      "community": 36,
       "norm_label": "drum_detector.py"
     },
     {
@@ -2400,17 +2460,17 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector",
-      "community": 1,
+      "community": 36,
       "norm_label": "ffmpegnumpydrumdetector"
     },
     {
       "label": ".detect()",
       "file_type": "code",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L17",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_detect",
-      "community": 1,
+      "community": 36,
       "norm_label": ".detect()"
     },
     {
@@ -2420,7 +2480,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_drum_detector_py_path",
-      "community": 1,
+      "community": 36,
       "norm_label": "path"
     },
     {
@@ -2430,37 +2490,57 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_drum_detector_py_any",
-      "community": 1,
+      "community": 36,
       "norm_label": "any"
     },
     {
       "label": "._decode_mono()",
       "file_type": "code",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L24",
+      "source_location": "L27",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_decode_mono",
-      "community": 1,
+      "community": 36,
       "norm_label": "._decode_mono()"
     },
     {
       "label": "._extract_band_peaks()",
       "file_type": "code",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L39",
+      "source_location": "L42",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_extract_band_peaks",
-      "community": 1,
+      "community": 36,
       "norm_label": "._extract_band_peaks()"
+    },
+    {
+      "label": "._decay_ratio()",
+      "file_type": "code",
+      "source_file": "src/infrastructure/adapters/drum_detector.py",
+      "source_location": "L66",
+      "_origin": "ast",
+      "id": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_decay_ratio",
+      "community": 36,
+      "norm_label": "._decay_ratio()"
+    },
+    {
+      "label": "._refine_instrument()",
+      "file_type": "code",
+      "source_file": "src/infrastructure/adapters/drum_detector.py",
+      "source_location": "L72",
+      "_origin": "ast",
+      "id": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_refine_instrument",
+      "community": 36,
+      "norm_label": "._refine_instrument()"
     },
     {
       "label": "._pick_peaks()",
       "file_type": "code",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L61",
+      "source_location": "L81",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_pick_peaks",
-      "community": 1,
+      "community": 36,
       "norm_label": "._pick_peaks()"
     },
     {
@@ -2470,7 +2550,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_llm_reviewer",
-      "community": 1,
+      "community": 36,
       "norm_label": "llm_reviewer.py"
     },
     {
@@ -2480,7 +2560,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_llm_reviewer_llamacppreviewer",
-      "community": 1,
+      "community": 36,
       "norm_label": "llamacppreviewer"
     },
     {
@@ -2490,7 +2570,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_llm_reviewer_llamacppreviewer_init",
-      "community": 1,
+      "community": 36,
       "norm_label": ".__init__()"
     },
     {
@@ -2500,7 +2580,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_llm_reviewer_llamacppreviewer_review",
-      "community": 1,
+      "community": 36,
       "norm_label": ".review()"
     },
     {
@@ -2510,7 +2590,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_preflight",
-      "community": 7,
+      "community": 36,
       "norm_label": "preflight.py"
     },
     {
@@ -2520,7 +2600,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_preflight_systempreflightchecker",
-      "community": 7,
+      "community": 36,
       "norm_label": "systempreflightchecker"
     },
     {
@@ -2530,7 +2610,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_preflight_systempreflightchecker_check",
-      "community": 7,
+      "community": 36,
       "norm_label": ".check()"
     },
     {
@@ -2540,38 +2620,18 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_separator",
-      "community": 38,
+      "community": 36,
       "norm_label": "separator.py"
     },
     {
-      "label": "DemucsSeparator",
+      "label": "_is_non_empty()",
       "file_type": "code",
       "source_file": "src/infrastructure/adapters/separator.py",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "src_infrastructure_adapters_separator_demucsseparator",
-      "community": 38,
-      "norm_label": "demucsseparator"
-    },
-    {
-      "label": ".__init__()",
-      "file_type": "code",
-      "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L13",
-      "_origin": "ast",
-      "id": "src_infrastructure_adapters_separator_demucsseparator_init",
-      "community": 38,
-      "norm_label": ".__init__()"
-    },
-    {
-      "label": ".separate()",
-      "file_type": "code",
-      "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L17",
-      "_origin": "ast",
-      "id": "src_infrastructure_adapters_separator_demucsseparator_separate",
-      "community": 38,
-      "norm_label": ".separate()"
+      "id": "src_infrastructure_adapters_separator_is_non_empty",
+      "community": 36,
+      "norm_label": "_is_non_empty()"
     },
     {
       "label": "Path",
@@ -2580,27 +2640,57 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_separator_py_path",
-      "community": 38,
+      "community": 36,
       "norm_label": "path"
+    },
+    {
+      "label": "DemucsSeparator",
+      "file_type": "code",
+      "source_file": "src/infrastructure/adapters/separator.py",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "src_infrastructure_adapters_separator_demucsseparator",
+      "community": 36,
+      "norm_label": "demucsseparator"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "src/infrastructure/adapters/separator.py",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "src_infrastructure_adapters_separator_demucsseparator_init",
+      "community": 36,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".separate()",
+      "file_type": "code",
+      "source_file": "src/infrastructure/adapters/separator.py",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "src_infrastructure_adapters_separator_demucsseparator_separate",
+      "community": 36,
+      "norm_label": ".separate()"
     },
     {
       "label": "._run_demucs()",
       "file_type": "code",
       "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L36",
+      "source_location": "L55",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_separator_demucsseparator_run_demucs",
-      "community": 38,
+      "community": 36,
       "norm_label": "._run_demucs()"
     },
     {
       "label": "._write_no_drums()",
       "file_type": "code",
       "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L50",
+      "source_location": "L69",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_separator_demucsseparator_write_no_drums",
-      "community": 38,
+      "community": 36,
       "norm_label": "._write_no_drums()"
     },
     {
@@ -2900,7 +2990,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_infrastructure_storage",
-      "community": 6,
+      "community": 2,
       "norm_label": "storage.py"
     },
     {
@@ -2910,7 +3000,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localpathvalidator",
-      "community": 6,
+      "community": 2,
       "norm_label": "localpathvalidator"
     },
     {
@@ -2920,7 +3010,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localpathvalidator_exists",
-      "community": 6,
+      "community": 2,
       "norm_label": ".exists()"
     },
     {
@@ -2930,7 +3020,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localpathvalidator_is_dir",
-      "community": 6,
+      "community": 2,
       "norm_label": ".is_dir()"
     },
     {
@@ -2940,7 +3030,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localpathvalidator_is_file",
-      "community": 6,
+      "community": 2,
       "norm_label": ".is_file()"
     },
     {
@@ -2950,7 +3040,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore",
-      "community": 6,
+      "community": 2,
       "norm_label": "localartifactstore"
     },
     {
@@ -2960,7 +3050,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_init",
-      "community": 6,
+      "community": 2,
       "norm_label": ".__init__()"
     },
     {
@@ -2970,7 +3060,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_infrastructure_storage_py_path",
-      "community": 6,
+      "community": 2,
       "norm_label": "path"
     },
     {
@@ -2980,7 +3070,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_work_dir",
-      "community": 6,
+      "community": 2,
       "norm_label": ".work_dir()"
     },
     {
@@ -2990,7 +3080,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_out_dir",
-      "community": 6,
+      "community": 2,
       "norm_label": ".out_dir()"
     },
     {
@@ -3000,7 +3090,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_load_dictionary",
-      "community": 6,
+      "community": 2,
       "norm_label": ".load_dictionary()"
     },
     {
@@ -3010,7 +3100,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_infrastructure_storage_py_any",
-      "community": 6,
+      "community": 2,
       "norm_label": "any"
     },
     {
@@ -3020,7 +3110,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_load_json",
-      "community": 6,
+      "community": 2,
       "norm_label": ".load_json()"
     },
     {
@@ -3030,7 +3120,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_save_json_atomic",
-      "community": 6,
+      "community": 2,
       "norm_label": ".save_json_atomic()"
     },
     {
@@ -3040,7 +3130,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_save_text_atomic",
-      "community": 6,
+      "community": 2,
       "norm_label": ".save_text_atomic()"
     },
     {
@@ -3050,7 +3140,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_append_log",
-      "community": 6,
+      "community": 2,
       "norm_label": ".append_log()"
     },
     {
@@ -3060,7 +3150,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_list_mp3s_in_dir",
-      "community": 6,
+      "community": 2,
       "norm_label": ".list_mp3s_in_dir()"
     },
     {
@@ -3070,7 +3160,7 @@
       "source_location": "L71",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_resolve_safe_output",
-      "community": 6,
+      "community": 2,
       "norm_label": ".resolve_safe_output()"
     },
     {
@@ -3080,7 +3170,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_file_exists_nonempty",
-      "community": 6,
+      "community": 2,
       "norm_label": ".file_exists_nonempty()"
     },
     {
@@ -3444,13 +3534,63 @@
       "norm_label": "__init__.py"
     },
     {
+      "label": "test_adapters_parity.py",
+      "file_type": "code",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_unit_test_adapters_parity",
+      "community": 36,
+      "norm_label": "test_adapters_parity.py"
+    },
+    {
+      "label": "TestAdaptersParity",
+      "file_type": "code",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "tests_unit_test_adapters_parity_testadaptersparity",
+      "community": 36,
+      "norm_label": "testadaptersparity"
+    },
+    {
+      "label": ".test_separator_reuses_non_empty_preseparated_stems()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "tests_unit_test_adapters_parity_testadaptersparity_test_separator_reuses_non_empty_preseparated_stems",
+      "community": 36,
+      "norm_label": ".test_separator_reuses_non_empty_preseparated_stems()"
+    },
+    {
+      "label": ".test_separator_ignores_empty_preseparated_stems()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L39",
+      "_origin": "ast",
+      "id": "tests_unit_test_adapters_parity_testadaptersparity_test_separator_ignores_empty_preseparated_stems",
+      "community": 36,
+      "norm_label": ".test_separator_ignores_empty_preseparated_stems()"
+    },
+    {
+      "label": ".test_drum_detector_decay_ratio_distinguishes_h_ha_pa1_and_rc()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L75",
+      "_origin": "ast",
+      "id": "tests_unit_test_adapters_parity_testadaptersparity_test_drum_detector_decay_ratio_distinguishes_h_ha_pa1_and_rc",
+      "community": 36,
+      "norm_label": ".test_drum_detector_decay_ratio_distinguishes_h_ha_pa1_and_rc()"
+    },
+    {
       "label": "test_application_chain.py",
       "file_type": "code",
       "source_file": "tests/unit/test_application_chain.py",
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain",
-      "community": 1,
+      "community": 35,
       "norm_label": "test_application_chain.py"
     },
     {
@@ -3590,7 +3730,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_flakyseparator",
-      "community": 1,
+      "community": 35,
       "norm_label": "flakyseparator"
     },
     {
@@ -3600,7 +3740,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_flakyseparator_init",
-      "community": 1,
+      "community": 35,
       "norm_label": ".__init__()"
     },
     {
@@ -3620,7 +3760,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_faketranscriber",
-      "community": 1,
+      "community": 35,
       "norm_label": "faketranscriber"
     },
     {
@@ -3630,7 +3770,7 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_faketranscriber_transcribe",
-      "community": 1,
+      "community": 35,
       "norm_label": ".transcribe()"
     },
     {
@@ -3640,7 +3780,7 @@
       "source_location": "L70",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_fakebeattracker",
-      "community": 1,
+      "community": 35,
       "norm_label": "fakebeattracker"
     },
     {
@@ -3650,7 +3790,7 @@
       "source_location": "L71",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_fakebeattracker_analyze",
-      "community": 1,
+      "community": 35,
       "norm_label": ".analyze()"
     },
     {
@@ -3660,7 +3800,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_fakedetector",
-      "community": 1,
+      "community": 35,
       "norm_label": "fakedetector"
     },
     {
@@ -3670,7 +3810,7 @@
       "source_location": "L76",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_fakedetector_detect",
-      "community": 1,
+      "community": 35,
       "norm_label": ".detect()"
     },
     {
@@ -3680,7 +3820,7 @@
       "source_location": "L80",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_brokenorinvalidllm",
-      "community": 1,
+      "community": 35,
       "norm_label": "brokenorinvalidllm"
     },
     {
@@ -3690,7 +3830,7 @@
       "source_location": "L81",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_brokenorinvalidllm_init",
-      "community": 1,
+      "community": 35,
       "norm_label": ".__init__()"
     },
     {
@@ -3700,7 +3840,7 @@
       "source_location": "L84",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_brokenorinvalidllm_review",
-      "community": 1,
+      "community": 35,
       "norm_label": ".review()"
     },
     {
@@ -3710,7 +3850,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_testpipelinechain",
-      "community": 1,
+      "community": 35,
       "norm_label": "testpipelinechain"
     },
     {
@@ -3740,7 +3880,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo",
-      "community": 2,
+      "community": 7,
       "norm_label": "inmemoryjobrepo"
     },
     {
@@ -3750,7 +3890,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_init",
-      "community": 2,
+      "community": 7,
       "norm_label": ".__init__()"
     },
     {
@@ -3760,7 +3900,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_save",
-      "community": 2,
+      "community": 7,
       "norm_label": ".save()"
     },
     {
@@ -3770,7 +3910,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_get_by_id",
-      "community": 2,
+      "community": 7,
       "norm_label": ".get_by_id()"
     },
     {
@@ -3780,7 +3920,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_list_jobs",
-      "community": 2,
+      "community": 7,
       "norm_label": ".list_jobs()"
     },
     {
@@ -3790,7 +3930,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_next_pending",
-      "community": 2,
+      "community": 7,
       "norm_label": ".next_pending()"
     },
     {
@@ -3800,7 +3940,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_list_running",
-      "community": 2,
+      "community": 7,
       "norm_label": ".list_running()"
     },
     {
@@ -3940,7 +4080,7 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakedownloader_init",
-      "community": 37,
+      "community": 2,
       "norm_label": ".__init__()"
     },
     {
@@ -3950,7 +4090,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_py_path",
-      "community": 37,
+      "community": 2,
       "norm_label": "path"
     },
     {
@@ -3990,7 +4130,7 @@
       "source_location": "L96",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore",
-      "community": 37,
+      "community": 2,
       "norm_label": "fakestore"
     },
     {
@@ -4000,7 +4140,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore_init",
-      "community": 37,
+      "community": 2,
       "norm_label": ".__init__()"
     },
     {
@@ -4010,7 +4150,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore_work_dir",
-      "community": 37,
+      "community": 2,
       "norm_label": ".work_dir()"
     },
     {
@@ -4020,7 +4160,7 @@
       "source_location": "L105",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore_out_dir",
-      "community": 37,
+      "community": 2,
       "norm_label": ".out_dir()"
     },
     {
@@ -4030,7 +4170,7 @@
       "source_location": "L110",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore_load_dictionary",
-      "community": 37,
+      "community": 2,
       "norm_label": ".load_dictionary()"
     },
     {
@@ -4040,7 +4180,7 @@
       "source_location": "L113",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore_load_json",
-      "community": 37,
+      "community": 2,
       "norm_label": ".load_json()"
     },
     {
@@ -4050,7 +4190,7 @@
       "source_location": "L116",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore_save_json_atomic",
-      "community": 37,
+      "community": 2,
       "norm_label": ".save_json_atomic()"
     },
     {
@@ -4060,7 +4200,7 @@
       "source_location": "L119",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore_save_text_atomic",
-      "community": 37,
+      "community": 2,
       "norm_label": ".save_text_atomic()"
     },
     {
@@ -4070,7 +4210,7 @@
       "source_location": "L122",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore_append_log",
-      "community": 37,
+      "community": 2,
       "norm_label": ".append_log()"
     },
     {
@@ -4080,7 +4220,7 @@
       "source_location": "L125",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore_list_mp3s_in_dir",
-      "community": 37,
+      "community": 2,
       "norm_label": ".list_mp3s_in_dir()"
     },
     {
@@ -4090,7 +4230,7 @@
       "source_location": "L128",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore_resolve_safe_output",
-      "community": 37,
+      "community": 2,
       "norm_label": ".resolve_safe_output()"
     },
     {
@@ -4100,7 +4240,7 @@
       "source_location": "L137",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_fakestore_file_exists_nonempty",
-      "community": 37,
+      "community": 2,
       "norm_label": ".file_exists_nonempty()"
     },
     {
@@ -4132,6 +4272,76 @@
       "id": "tests_unit_test_application_use_cases_testapplicationusecases_test_download_blocks_traversal_and_not_ready",
       "community": 2,
       "norm_label": ".test_download_blocks_traversal_and_not_ready()"
+    },
+    {
+      "label": "test_cifra_alignment.py",
+      "file_type": "code",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_unit_test_cifra_alignment",
+      "community": 1,
+      "norm_label": "test_cifra_alignment.py"
+    },
+    {
+      "label": "TestCifraAlignment",
+      "file_type": "code",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "tests_unit_test_cifra_alignment_testcifraalignment",
+      "community": 1,
+      "norm_label": "testcifraalignment"
+    },
+    {
+      "label": ".test_aligns_code_horizontally_above_exact_word()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "tests_unit_test_cifra_alignment_testcifraalignment_test_aligns_code_horizontally_above_exact_word",
+      "community": 1,
+      "norm_label": ".test_aligns_code_horizontally_above_exact_word()"
+    },
+    {
+      "label": ".test_does_not_repeat_unchanged_code_on_next_line()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "tests_unit_test_cifra_alignment_testcifraalignment_test_does_not_repeat_unchanged_code_on_next_line",
+      "community": 1,
+      "norm_label": ".test_does_not_repeat_unchanged_code_on_next_line()"
+    },
+    {
+      "label": ".test_fallback_without_words_places_at_col_zero()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "tests_unit_test_cifra_alignment_testcifraalignment_test_fallback_without_words_places_at_col_zero",
+      "community": 1,
+      "norm_label": ".test_fallback_without_words_places_at_col_zero()"
+    },
+    {
+      "label": ".test_wraps_long_segments_around_72_chars()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "tests_unit_test_cifra_alignment_testcifraalignment_test_wraps_long_segments_around_72_chars",
+      "community": 1,
+      "norm_label": ".test_wraps_long_segments_around_72_chars()"
+    },
+    {
+      "label": ".test_marks_intro_pause_and_empty_lyrics()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L54",
+      "_origin": "ast",
+      "id": "tests_unit_test_cifra_alignment_testcifraalignment_test_marks_intro_pause_and_empty_lyrics",
+      "community": 1,
+      "norm_label": ".test_marks_intro_pause_and_empty_lyrics()"
     },
     {
       "label": "test_domain_rules.py",
@@ -4364,64 +4574,174 @@
       "norm_label": "genovalv.drums.custom.chords"
     },
     {
-      "label": "Objetivo",
+      "label": "Sum\u00e1rio",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L5",
+      "source_location": "L28",
       "_origin": "ast",
-      "id": "readme_objetivo",
+      "id": "readme_sum\u00e1rio",
       "community": 0,
-      "norm_label": "objetivo"
+      "norm_label": "sumario"
     },
     {
-      "label": "Arquitetura",
+      "label": "O que faz",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L8",
+      "source_location": "L44",
       "_origin": "ast",
-      "id": "readme_arquitetura",
+      "id": "readme_o_que_faz",
       "community": 0,
-      "norm_label": "arquitetura"
+      "norm_label": "o que faz"
     },
     {
-      "label": "Endpoints",
+      "label": "Arquitetura e Padr\u00f5es",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L14",
+      "source_location": "L63",
       "_origin": "ast",
-      "id": "readme_endpoints",
+      "id": "readme_arquitetura_e_padr\u00f5es",
       "community": 0,
-      "norm_label": "endpoints"
+      "norm_label": "arquitetura e padroes"
+    },
+    {
+      "label": "Ciclo de vida do Job (`State`)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L72",
+      "_origin": "ast",
+      "id": "readme_ciclo_de_vida_do_job_state",
+      "community": 0,
+      "norm_label": "ciclo de vida do job (`state`)"
+    },
+    {
+      "label": "Requisitos",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L85",
+      "_origin": "ast",
+      "id": "readme_requisitos",
+      "community": 0,
+      "norm_label": "requisitos"
+    },
+    {
+      "label": "Instala\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L96",
+      "_origin": "ast",
+      "id": "readme_instala\u00e7\u00e3o",
+      "community": 0,
+      "norm_label": "instalacao"
     },
     {
       "label": "Como executar",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L20",
+      "source_location": "L111",
       "_origin": "ast",
       "id": "readme_como_executar",
       "community": 0,
       "norm_label": "como executar"
     },
     {
+      "label": "Endpoints da API",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L132",
+      "_origin": "ast",
+      "id": "readme_endpoints_da_api",
+      "community": 0,
+      "norm_label": "endpoints da api"
+    },
+    {
+      "label": "1. Submeter job (`POST /api/jobs/`)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L134",
+      "_origin": "ast",
+      "id": "readme_1_submeter_job_post_api_jobs",
+      "community": 0,
+      "norm_label": "1. submeter job (`post /api/jobs/`)"
+    },
+    {
+      "label": "2. Listar hist\u00f3rico (`GET /api/jobs/`)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L158",
+      "_origin": "ast",
+      "id": "readme_2_listar_hist\u00f3rico_get_api_jobs",
+      "community": 0,
+      "norm_label": "2. listar historico (`get /api/jobs/`)"
+    },
+    {
+      "label": "3. Detalhe do job (`GET /api/jobs/<job_id>/`)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L162",
+      "_origin": "ast",
+      "id": "readme_3_detalhe_do_job_get_api_jobs_job_id",
+      "community": 0,
+      "norm_label": "3. detalhe do job (`get /api/jobs/<job_id>/`)"
+    },
+    {
+      "label": "4. Download de artefatos (`GET /api/tracks/<track_id>/download/<artifact>/`)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L166",
+      "_origin": "ast",
+      "id": "readme_4_download_de_artefatos_get_api_tracks_track_id_download_artifact",
+      "community": 0,
+      "norm_label": "4. download de artefatos (`get /api/tracks/<track_id>/download/<artifact>/`)"
+    },
+    {
+      "label": "Etapas do pipeline (Worker)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L175",
+      "_origin": "ast",
+      "id": "readme_etapas_do_pipeline_worker",
+      "community": 0,
+      "norm_label": "etapas do pipeline (worker)"
+    },
+    {
+      "label": "Dicion\u00e1rio de c\u00f3digos",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L192",
+      "_origin": "ast",
+      "id": "readme_dicion\u00e1rio_de_c\u00f3digos",
+      "community": 0,
+      "norm_label": "dicionario de codigos"
+    },
+    {
       "label": "Testes",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L28",
+      "source_location": "L211",
       "_origin": "ast",
       "id": "readme_testes",
       "community": 0,
       "norm_label": "testes"
     },
     {
-      "label": "Regras de dom\u00ednio",
+      "label": "Estrutura do projeto",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L34",
+      "source_location": "L225",
       "_origin": "ast",
-      "id": "readme_regras_de_dom\u00ednio",
+      "id": "readme_estrutura_do_projeto",
       "community": 0,
-      "norm_label": "regras de dominio"
+      "norm_label": "estrutura do projeto"
+    },
+    {
+      "label": "Limita\u00e7\u00f5es e pend\u00eancias",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L256",
+      "_origin": "ast",
+      "id": "readme_limita\u00e7\u00f5es_e_pend\u00eancias",
+      "community": 0,
+      "norm_label": "limitacoes e pendencias"
     },
     {
       "label": "genovalv-drums-custom-chords.md",
@@ -4956,6 +5276,336 @@
     {
       "label": "design.md",
       "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_design",
+      "community": 23,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design: Pipeline Parity & README Badges",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_design_design_pipeline_parity_readme_badges",
+      "community": 23,
+      "norm_label": "design: pipeline parity & readme badges"
+    },
+    {
+      "label": "Context & Constraints",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_design_context_constraints",
+      "community": 23,
+      "norm_label": "context & constraints"
+    },
+    {
+      "label": "Technical Decisions",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/design.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_design_technical_decisions",
+      "community": 23,
+      "norm_label": "technical decisions"
+    },
+    {
+      "label": "Contracts & Data Model",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/design.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_design_contracts_data_model",
+      "community": 23,
+      "norm_label": "contracts & data model"
+    },
+    {
+      "label": "Risks & Mitigations",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/design.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_design_risks_mitigations",
+      "community": 23,
+      "norm_label": "risks & mitigations"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_proposal",
+      "community": 22,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal: Pipeline Parity & README Badges",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_proposal_proposal_pipeline_parity_readme_badges",
+      "community": 22,
+      "norm_label": "proposal: pipeline parity & readme badges"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_proposal_why",
+      "community": 22,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_proposal_what_changes",
+      "community": 22,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "Out of Scope",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_proposal_out_of_scope",
+      "community": 22,
+      "norm_label": "out of scope"
+    },
+    {
+      "label": "Capabilities & Impact",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_proposal_capabilities_impact",
+      "community": 22,
+      "norm_label": "capabilities & impact"
+    },
+    {
+      "label": "Success Criteria",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_proposal_success_criteria",
+      "community": 22,
+      "norm_label": "success criteria"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec",
+      "community": 6,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Delta Spec: Pipeline Parity & README Badges",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_delta_spec_pipeline_parity_readme_badges",
+      "community": 6,
+      "norm_label": "delta spec: pipeline parity & readme badges"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_added_requirements",
+      "community": 6,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Alinhamento horizontal por palavra e sil\u00eancio vocal na cifra",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_requirement_alinhamento_horizontal_por_palavra_e_sil\u00eancio_vocal_na_cifra",
+      "community": 6,
+      "norm_label": "requirement: alinhamento horizontal por palavra e silencio vocal na cifra"
+    },
+    {
+      "label": "Scenario: Segmento com palavras e mudan\u00e7a de padr\u00e3o no meio da frase",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_scenario_segmento_com_palavras_e_mudan\u00e7a_de_padr\u00e3o_no_meio_da_frase",
+      "community": 6,
+      "norm_label": "scenario: segmento com palavras e mudanca de padrao no meio da frase"
+    },
+    {
+      "label": "Scenario: Segmento sem altera\u00e7\u00e3o de c\u00f3digo",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_scenario_segmento_sem_altera\u00e7\u00e3o_de_c\u00f3digo",
+      "community": 6,
+      "norm_label": "scenario: segmento sem alteracao de codigo"
+    },
+    {
+      "label": "Requirement: Reuso de stems pr\u00e9-separados",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_requirement_reuso_de_stems_pr\u00e9_separados",
+      "community": 6,
+      "norm_label": "requirement: reuso de stems pre-separados"
+    },
+    {
+      "label": "Scenario: Stems j\u00e1 presentes em `separated/`",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_scenario_stems_j\u00e1_presentes_em_separated",
+      "community": 6,
+      "norm_label": "scenario: stems ja presentes em `separated/`"
+    },
+    {
+      "label": "Requirement: Refinamento de detec\u00e7\u00e3o por decaimento/choke",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_requirement_refinamento_de_detec\u00e7\u00e3o_por_decaimento_choke",
+      "community": 6,
+      "norm_label": "requirement: refinamento de deteccao por decaimento/choke"
+    },
+    {
+      "label": "Scenario: Ataque curto vs sustentado na banda de pratos",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_scenario_ataque_curto_vs_sustentado_na_banda_de_pratos",
+      "community": 6,
+      "norm_label": "scenario: ataque curto vs sustentado na banda de pratos"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_tasks",
+      "community": 19,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks: Pipeline Parity & README Badges",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_tasks_tasks_pipeline_parity_readme_badges",
+      "community": 19,
+      "norm_label": "tasks: pipeline parity & readme badges"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_tasks_0_branch",
+      "community": 19,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Alinhamento da Cifra (`src/domain/cifra.py`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_tasks_1_alinhamento_da_cifra_src_domain_cifra_py",
+      "community": 19,
+      "norm_label": "1. alinhamento da cifra (`src/domain/cifra.py`)"
+    },
+    {
+      "label": "1.2 Commit Grupo 1",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_tasks_1_2_commit_grupo_1",
+      "community": 19,
+      "norm_label": "1.2 commit grupo 1"
+    },
+    {
+      "label": "2. Paridade de \u00c1udio & Depend\u00eancias (`requirements.txt`, `separator.py`, `drum_detector.py`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_tasks_2_paridade_de_\u00e1udio_depend\u00eancias_requirements_txt_separator_py_drum_detector_py",
+      "community": 19,
+      "norm_label": "2. paridade de audio & dependencias (`requirements.txt`, `separator.py`, `drum_detector.py`)"
+    },
+    {
+      "label": "2.3 Commit Grupo 2",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_tasks_2_3_commit_grupo_2",
+      "community": 19,
+      "norm_label": "2.3 commit grupo 2"
+    },
+    {
+      "label": "3. Execute Tests (Unit / Integration)",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_tasks_3_execute_tests_unit_integration",
+      "community": 19,
+      "norm_label": "3. execute tests (unit / integration)"
+    },
+    {
+      "label": "4. Pre-PR Checklist",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_tasks_4_pre_pr_checklist",
+      "community": 19,
+      "norm_label": "4. pre-pr checklist"
+    },
+    {
+      "label": "5. Create PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "openspec_changes_pipeline_parity_and_readme_tasks_5_create_pr",
+      "community": 19,
+      "norm_label": "5. create pr"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
       "source_file": "openspec/schemas/genova-flow/templates/design.md",
       "source_location": "L1",
       "_origin": "ast",
@@ -5271,8 +5921,8 @@
       "source_file": "config/asgi.py",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_config_asgi_rationale_1",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_config_asgi_py",
+      "source": "config_asgi_rationale_1",
+      "target": "config_asgi",
       "confidence_score": 1.0
     },
     {
@@ -5301,8 +5951,8 @@
       "source_file": "config/wsgi.py",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_config_wsgi_rationale_1",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_config_wsgi_py",
+      "source": "config_wsgi_rationale_1",
+      "target": "config_wsgi",
       "confidence_score": 1.0
     },
     {
@@ -5311,8 +5961,8 @@
       "source_file": "manage.py",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_manage_py",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_manage_main",
+      "source": "manage",
+      "target": "manage_main",
       "confidence_score": 1.0
     },
     {
@@ -5321,8 +5971,8 @@
       "source_file": "manage.py",
       "source_location": "L8",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_manage_rationale_8",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_drums_custom_chords_manage_main",
+      "source": "manage_rationale_8",
+      "target": "manage_main",
       "confidence_score": 1.0
     },
     {
@@ -5989,7 +6639,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L44",
+      "source_location": "L63",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_separator_demucsseparator_run_demucs",
       "target": "runtimeerror"
@@ -12490,7 +13140,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L34",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "src_domain_cifra",
+      "target": "src_domain_cifra_build_annotation_line",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L132",
       "weight": 1.0,
       "source": "src_domain_cifra",
       "target": "src_domain_cifra_build_deterministic_cifra",
@@ -12500,7 +13160,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L59",
+      "source_location": "L124",
+      "weight": 1.0,
+      "source": "src_domain_cifra",
+      "target": "src_domain_cifra_codes_in_window",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L167",
       "weight": 1.0,
       "source": "src_domain_cifra",
       "target": "src_domain_cifra_extract_drum_codes",
@@ -12510,7 +13180,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L25",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "src_domain_cifra",
       "target": "src_domain_cifra_find_bar_for_time",
@@ -12520,10 +13190,50 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L63",
+      "source_location": "L171",
       "weight": 1.0,
       "source": "src_domain_cifra",
       "target": "src_domain_cifra_is_valid_llm_review",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "src_domain_cifra",
+      "target": "src_domain_cifra_resolve_col",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "src_domain_cifra",
+      "target": "src_domain_cifra_split_long_segment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "src_domain_cifra",
+      "target": "src_domain_cifra_word_col_map",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "src_domain_cifra",
+      "target": "src_domain_cifra_wrap_text",
       "confidence_score": 1.0
     },
     {
@@ -12571,6 +13281,28 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_domain_cifra",
+      "target": "src_domain_entities_lyricword",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment",
+      "target": "src_domain_cifra",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -12582,33 +13314,143 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/domain/cifra.py",
-      "source_location": "L47",
-      "weight": 1.0,
-      "source": "src_domain_cifra_build_deterministic_cifra",
-      "target": "src_domain_cifra_find_bar_for_time",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "references",
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L25",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "src_domain_cifra_find_bar_for_time",
       "target": "src_domain_entities_bar",
       "confidence_score": 1.0
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "src_domain_cifra_split_long_segment",
+      "target": "src_domain_cifra_wrap_text",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L158",
+      "weight": 1.0,
+      "source": "src_domain_cifra_build_deterministic_cifra",
+      "target": "src_domain_cifra_split_long_segment",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "references",
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L34",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "src_domain_cifra_split_long_segment",
+      "target": "src_domain_entities_lyricsegment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "src_domain_cifra_build_annotation_line",
+      "target": "src_domain_cifra_word_col_map",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "src_domain_cifra_word_col_map",
+      "target": "src_domain_entities_lyricword",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L114",
+      "weight": 1.0,
+      "source": "src_domain_cifra_build_annotation_line",
+      "target": "src_domain_cifra_resolve_col",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "src_domain_cifra_resolve_col",
+      "target": "src_domain_entities_lyricsegment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "src_domain_cifra_resolve_col",
+      "target": "src_domain_entities_lyricword",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "src_domain_cifra_build_annotation_line",
+      "target": "src_domain_entities_lyricsegment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L159",
+      "weight": 1.0,
+      "source": "src_domain_cifra_build_deterministic_cifra",
+      "target": "src_domain_cifra_build_annotation_line",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L146",
+      "weight": 1.0,
+      "source": "src_domain_cifra_build_deterministic_cifra",
+      "target": "src_domain_cifra_codes_in_window",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "src/domain/cifra.py",
+      "source_location": "L132",
       "weight": 1.0,
       "source": "src_domain_cifra_build_deterministic_cifra",
       "target": "src_domain_entities_bar",
@@ -12619,7 +13461,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L34",
+      "source_location": "L132",
       "weight": 1.0,
       "source": "src_domain_cifra_build_deterministic_cifra",
       "target": "src_domain_entities_drumpattern",
@@ -12630,11 +13472,77 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L34",
+      "source_location": "L132",
       "weight": 1.0,
       "source": "src_domain_cifra_build_deterministic_cifra",
       "target": "src_domain_entities_lyricsegment",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment",
+      "target": "src_domain_cifra_build_deterministic_cifra",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_aligns_code_horizontally_above_exact_word",
+      "target": "src_domain_cifra_build_deterministic_cifra"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_does_not_repeat_unchanged_code_on_next_line",
+      "target": "src_domain_cifra_build_deterministic_cifra"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_fallback_without_words_places_at_col_zero",
+      "target": "src_domain_cifra_build_deterministic_cifra"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_marks_intro_pause_and_empty_lyrics",
+      "target": "src_domain_cifra_build_deterministic_cifra"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_wraps_long_segments_around_72_chars",
+      "target": "src_domain_cifra_build_deterministic_cifra"
     },
     {
       "relation": "imports",
@@ -12663,7 +13571,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/domain/cifra.py",
-      "source_location": "L66",
+      "source_location": "L174",
       "weight": 1.0,
       "source": "src_domain_cifra_is_valid_llm_review",
       "target": "src_domain_cifra_extract_drum_codes",
@@ -12974,6 +13882,17 @@
       "source_location": "L11",
       "weight": 1.0,
       "source": "tests_unit_test_application_use_cases",
+      "target": "src_domain_entities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment",
       "target": "src_domain_entities",
       "confidence_score": 1.0
     },
@@ -13910,6 +14829,82 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment",
+      "target": "src_domain_entities_bar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment",
+      "target": "src_domain_entities_bar",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_aligns_code_horizontally_above_exact_word",
+      "target": "src_domain_entities_bar"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_does_not_repeat_unchanged_code_on_next_line",
+      "target": "src_domain_entities_bar"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_fallback_without_words_places_at_col_zero",
+      "target": "src_domain_entities_bar"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_marks_intro_pause_and_empty_lyrics",
+      "target": "src_domain_entities_bar"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_wraps_long_segments_around_72_chars",
+      "target": "src_domain_entities_bar"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_domain_rules.py",
       "source_location": "L4",
       "weight": 1.0,
@@ -13996,7 +14991,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L17",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_detect",
       "target": "src_domain_entities_drumevent",
@@ -14007,7 +15002,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L39",
+      "source_location": "L42",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_extract_band_peaks",
       "target": "src_domain_entities_drumevent",
@@ -14018,7 +15013,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L61",
+      "source_location": "L81",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_pick_peaks",
       "target": "src_domain_entities_drumevent",
@@ -14162,6 +15157,82 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment",
+      "target": "src_domain_entities_drumpattern",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment",
+      "target": "src_domain_entities_drumpattern",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_aligns_code_horizontally_above_exact_word",
+      "target": "src_domain_entities_drumpattern"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_does_not_repeat_unchanged_code_on_next_line",
+      "target": "src_domain_entities_drumpattern"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_fallback_without_words_places_at_col_zero",
+      "target": "src_domain_entities_drumpattern"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_marks_intro_pause_and_empty_lyrics",
+      "target": "src_domain_entities_drumpattern"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_wraps_long_segments_around_72_chars",
+      "target": "src_domain_entities_drumpattern"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_domain_rules.py",
       "source_location": "L4",
       "weight": 1.0,
@@ -14230,6 +15301,38 @@
       "source_location": "L24",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber_whispertranscriber_to_segment",
+      "target": "src_domain_entities_lyricword"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment",
+      "target": "src_domain_entities_lyricword",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment",
+      "target": "src_domain_entities_lyricword",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_aligns_code_horizontally_above_exact_word",
       "target": "src_domain_entities_lyricword"
     },
     {
@@ -14376,6 +15479,82 @@
       "source": "tests_unit_test_application_chain_testpipelinechain",
       "target": "src_domain_entities_lyricsegment",
       "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment",
+      "target": "src_domain_entities_lyricsegment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment",
+      "target": "src_domain_entities_lyricsegment",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_aligns_code_horizontally_above_exact_word",
+      "target": "src_domain_entities_lyricsegment"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_does_not_repeat_unchanged_code_on_next_line",
+      "target": "src_domain_entities_lyricsegment"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_fallback_without_words_places_at_col_zero",
+      "target": "src_domain_entities_lyricsegment"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_marks_intro_pause_and_empty_lyrics",
+      "target": "src_domain_entities_lyricsegment"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment_test_wraps_long_segments_around_72_chars",
+      "target": "src_domain_entities_lyricsegment"
     },
     {
       "relation": "imports",
@@ -16225,7 +17404,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L15",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_separator_demucsseparator_init",
       "target": "src_domain_submission_normalize_bitrate"
@@ -16630,10 +17809,31 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tests_unit_test_adapters_parity",
+      "target": "src_infrastructure_adapters_drum_detector",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L24",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector",
+      "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_decay_ratio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/drum_detector.py",
+      "source_location": "L27",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector",
       "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_decode_mono",
@@ -16643,7 +17843,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L17",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector",
       "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_detect",
@@ -16653,7 +17853,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L39",
+      "source_location": "L42",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector",
       "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_extract_band_peaks",
@@ -16663,10 +17863,20 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L61",
+      "source_location": "L81",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector",
       "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_pick_peaks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/drum_detector.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector",
+      "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_refine_instrument",
       "confidence_score": 1.0
     },
     {
@@ -16692,11 +17902,43 @@
       "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tests_unit_test_adapters_parity",
+      "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L6",
+      "weight": 0.8,
+      "source": "tests_unit_test_adapters_parity_testadaptersparity",
+      "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "tests_unit_test_adapters_parity_testadaptersparity_test_drum_detector_decay_ratio_distinguishes_h_ha_pa1_and_rc",
+      "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L21",
+      "source_location": "L24",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_detect",
       "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_decode_mono",
@@ -16707,7 +17949,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L22",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_detect",
       "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_extract_band_peaks",
@@ -16718,7 +17960,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L17",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_detect",
       "target": "src_infrastructure_adapters_drum_detector_py_any",
@@ -16729,7 +17971,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L17",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_detect",
       "target": "src_infrastructure_adapters_drum_detector_py_path",
@@ -16740,7 +17982,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L24",
+      "source_location": "L27",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_decode_mono",
       "target": "src_infrastructure_adapters_drum_detector_py_path",
@@ -16751,7 +17993,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L39",
+      "source_location": "L42",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_extract_band_peaks",
       "target": "src_infrastructure_adapters_drum_detector_py_any",
@@ -16762,10 +18004,32 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/drum_detector.py",
-      "source_location": "L58",
+      "source_location": "L63",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_extract_band_peaks",
       "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_pick_peaks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/drum_detector.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_pick_peaks",
+      "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_decay_ratio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/drum_detector.py",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_pick_peaks",
+      "target": "src_infrastructure_adapters_drum_detector_ffmpegnumpydrumdetector_refine_instrument",
       "confidence_score": 1.0
     },
     {
@@ -16866,30 +18130,97 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L12",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_separator",
       "target": "src_infrastructure_adapters_separator_demucsseparator",
       "confidence_score": 1.0
     },
     {
-      "relation": "method",
+      "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L13",
+      "source_location": "L12",
       "weight": 1.0,
-      "source": "src_infrastructure_adapters_separator_demucsseparator",
-      "target": "src_infrastructure_adapters_separator_demucsseparator_init",
+      "source": "src_infrastructure_adapters_separator",
+      "target": "src_infrastructure_adapters_separator_is_non_empty",
       "confidence_score": 1.0
     },
     {
-      "relation": "method",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_unit_test_adapters_parity",
+      "target": "src_infrastructure_adapters_separator",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L36",
+      "source_location": "L38",
       "weight": 1.0,
-      "source": "src_infrastructure_adapters_separator_demucsseparator",
-      "target": "src_infrastructure_adapters_separator_demucsseparator_run_demucs",
+      "source": "src_infrastructure_adapters_separator_demucsseparator_separate",
+      "target": "src_infrastructure_adapters_separator_is_non_empty",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/separator.py",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_separator_demucsseparator_write_no_drums",
+      "target": "src_infrastructure_adapters_separator_is_non_empty",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/separator.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_separator_is_non_empty",
+      "target": "src_infrastructure_adapters_separator_py_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/separator.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_separator_demucsseparator_run_demucs",
+      "target": "src_infrastructure_adapters_separator_py_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/separator.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_separator_demucsseparator_separate",
+      "target": "src_infrastructure_adapters_separator_py_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/separator.py",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_separator_demucsseparator_write_no_drums",
+      "target": "src_infrastructure_adapters_separator_py_path",
       "confidence_score": 1.0
     },
     {
@@ -16899,6 +18230,26 @@
       "source_location": "L17",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_separator_demucsseparator",
+      "target": "src_infrastructure_adapters_separator_demucsseparator_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/separator.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_separator_demucsseparator",
+      "target": "src_infrastructure_adapters_separator_demucsseparator_run_demucs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/separator.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_separator_demucsseparator",
       "target": "src_infrastructure_adapters_separator_demucsseparator_separate",
       "confidence_score": 1.0
     },
@@ -16906,7 +18257,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L50",
+      "source_location": "L69",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_separator_demucsseparator",
       "target": "src_infrastructure_adapters_separator_demucsseparator_write_no_drums",
@@ -16935,11 +18286,54 @@
       "target": "src_infrastructure_adapters_separator_demucsseparator"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_unit_test_adapters_parity",
+      "target": "src_infrastructure_adapters_separator_demucsseparator",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L7",
+      "weight": 0.8,
+      "source": "tests_unit_test_adapters_parity_testadaptersparity",
+      "target": "src_infrastructure_adapters_separator_demucsseparator",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "tests_unit_test_adapters_parity_testadaptersparity_test_separator_ignores_empty_preseparated_stems",
+      "target": "src_infrastructure_adapters_separator_demucsseparator"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "tests_unit_test_adapters_parity_testadaptersparity_test_separator_reuses_non_empty_preseparated_stems",
+      "target": "src_infrastructure_adapters_separator_demucsseparator"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L27",
+      "source_location": "L44",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_separator_demucsseparator_separate",
       "target": "src_infrastructure_adapters_separator_demucsseparator_run_demucs",
@@ -16950,43 +18344,10 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L30",
+      "source_location": "L50",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_separator_demucsseparator_separate",
       "target": "src_infrastructure_adapters_separator_demucsseparator_write_no_drums",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "context": "parameter_type",
-      "confidence": "EXTRACTED",
-      "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L17",
-      "weight": 1.0,
-      "source": "src_infrastructure_adapters_separator_demucsseparator_separate",
-      "target": "src_infrastructure_adapters_separator_py_path",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "context": "return_type",
-      "confidence": "EXTRACTED",
-      "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L36",
-      "weight": 1.0,
-      "source": "src_infrastructure_adapters_separator_demucsseparator_run_demucs",
-      "target": "src_infrastructure_adapters_separator_py_path",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "context": "parameter_type",
-      "confidence": "EXTRACTED",
-      "source_file": "src/infrastructure/adapters/separator.py",
-      "source_location": "L50",
-      "weight": 1.0,
-      "source": "src_infrastructure_adapters_separator_demucsseparator_write_no_drums",
-      "target": "src_infrastructure_adapters_separator_py_path",
       "confidence_score": 1.0
     },
     {
@@ -18766,6 +20127,46 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_unit_test_adapters_parity",
+      "target": "tests_unit_test_adapters_parity_testadaptersparity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "tests_unit_test_adapters_parity_testadaptersparity",
+      "target": "tests_unit_test_adapters_parity_testadaptersparity_test_drum_detector_decay_ratio_distinguishes_h_ha_pa1_and_rc",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "tests_unit_test_adapters_parity_testadaptersparity",
+      "target": "tests_unit_test_adapters_parity_testadaptersparity_test_separator_ignores_empty_preseparated_stems",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_adapters_parity.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tests_unit_test_adapters_parity_testadaptersparity",
+      "target": "tests_unit_test_adapters_parity_testadaptersparity_test_separator_reuses_non_empty_preseparated_stems",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_application_chain.py",
       "source_location": "L80",
       "weight": 1.0,
@@ -19933,6 +21334,66 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment",
+      "target": "tests_unit_test_cifra_alignment_testcifraalignment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment",
+      "target": "tests_unit_test_cifra_alignment_testcifraalignment_test_aligns_code_horizontally_above_exact_word",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment",
+      "target": "tests_unit_test_cifra_alignment_testcifraalignment_test_does_not_repeat_unchanged_code_on_next_line",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment",
+      "target": "tests_unit_test_cifra_alignment_testcifraalignment_test_fallback_without_words_places_at_col_zero",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment",
+      "target": "tests_unit_test_cifra_alignment_testcifraalignment_test_marks_intro_pause_and_empty_lyrics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_cifra_alignment.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "tests_unit_test_cifra_alignment_testcifraalignment",
+      "target": "tests_unit_test_cifra_alignment_testcifraalignment_test_wraps_long_segments_around_72_chars",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_domain_rules.py",
       "source_location": "L10",
       "weight": 1.0,
@@ -20167,17 +21628,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L8",
+      "source_location": "L63",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
-      "target": "readme_arquitetura",
+      "target": "readme_arquitetura_e_padr\u00f5es",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L20",
+      "source_location": "L111",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
       "target": "readme_como_executar",
@@ -20187,30 +21648,80 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L14",
+      "source_location": "L192",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
-      "target": "readme_endpoints",
+      "target": "readme_dicion\u00e1rio_de_c\u00f3digos",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L5",
+      "source_location": "L132",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
-      "target": "readme_objetivo",
+      "target": "readme_endpoints_da_api",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L34",
+      "source_location": "L225",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
-      "target": "readme_regras_de_dom\u00ednio",
+      "target": "readme_estrutura_do_projeto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L175",
+      "weight": 1.0,
+      "source": "readme_genovalv_drums_custom_chords",
+      "target": "readme_etapas_do_pipeline_worker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L96",
+      "weight": 1.0,
+      "source": "readme_genovalv_drums_custom_chords",
+      "target": "readme_instala\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L256",
+      "weight": 1.0,
+      "source": "readme_genovalv_drums_custom_chords",
+      "target": "readme_limita\u00e7\u00f5es_e_pend\u00eancias",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "readme_genovalv_drums_custom_chords",
+      "target": "readme_o_que_faz",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "readme_genovalv_drums_custom_chords",
+      "target": "readme_requisitos",
       "confidence_score": 1.0
     },
     {
@@ -20220,7 +21731,67 @@
       "source_location": "L28",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
+      "target": "readme_sum\u00e1rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L211",
+      "weight": 1.0,
+      "source": "readme_genovalv_drums_custom_chords",
       "target": "readme_testes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "readme_arquitetura_e_padr\u00f5es",
+      "target": "readme_ciclo_de_vida_do_job_state",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L134",
+      "weight": 1.0,
+      "source": "readme_endpoints_da_api",
+      "target": "readme_1_submeter_job_post_api_jobs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L158",
+      "weight": 1.0,
+      "source": "readme_endpoints_da_api",
+      "target": "readme_2_listar_hist\u00f3rico_get_api_jobs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L162",
+      "weight": 1.0,
+      "source": "readme_endpoints_da_api",
+      "target": "readme_3_detalhe_do_job_get_api_jobs_job_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L166",
+      "weight": 1.0,
+      "source": "readme_endpoints_da_api",
+      "target": "readme_4_download_de_artefatos_get_api_tracks_track_id_download_artifact",
       "confidence_score": 1.0
     },
     {
@@ -20706,6 +22277,296 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_design",
+      "target": "openspec_changes_pipeline_parity_and_readme_design_design_pipeline_parity_readme_badges",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_design_design_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_design_context_constraints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/design.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_design_design_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_design_contracts_data_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/design.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_design_design_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_design_risks_mitigations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/design.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_design_design_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_design_technical_decisions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_proposal",
+      "target": "openspec_changes_pipeline_parity_and_readme_proposal_proposal_pipeline_parity_readme_badges",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_proposal_proposal_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_proposal_capabilities_impact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_proposal_proposal_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_proposal_out_of_scope",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_proposal_proposal_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_proposal_success_criteria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_proposal_proposal_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/proposal.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_proposal_proposal_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec",
+      "target": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_delta_spec_pipeline_parity_readme_badges",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_delta_spec_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_added_requirements",
+      "target": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_requirement_alinhamento_horizontal_por_palavra_e_sil\u00eancio_vocal_na_cifra",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_added_requirements",
+      "target": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_requirement_refinamento_de_detec\u00e7\u00e3o_por_decaimento_choke",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_added_requirements",
+      "target": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_requirement_reuso_de_stems_pr\u00e9_separados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_requirement_alinhamento_horizontal_por_palavra_e_sil\u00eancio_vocal_na_cifra",
+      "target": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_scenario_segmento_com_palavras_e_mudan\u00e7a_de_padr\u00e3o_no_meio_da_frase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_requirement_alinhamento_horizontal_por_palavra_e_sil\u00eancio_vocal_na_cifra",
+      "target": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_scenario_segmento_sem_altera\u00e7\u00e3o_de_c\u00f3digo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_requirement_reuso_de_stems_pr\u00e9_separados",
+      "target": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_scenario_stems_j\u00e1_presentes_em_separated",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/specs/pipeline-parity-and-readme/spec.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_requirement_refinamento_de_detec\u00e7\u00e3o_por_decaimento_choke",
+      "target": "openspec_changes_pipeline_parity_and_readme_specs_pipeline_parity_and_readme_spec_scenario_ataque_curto_vs_sustentado_na_banda_de_pratos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_tasks",
+      "target": "openspec_changes_pipeline_parity_and_readme_tasks_tasks_pipeline_parity_readme_badges",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_tasks_tasks_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_tasks_tasks_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_tasks_1_alinhamento_da_cifra_src_domain_cifra_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_tasks_tasks_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_tasks_2_paridade_de_\u00e1udio_depend\u00eancias_requirements_txt_separator_py_drum_detector_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_tasks_tasks_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_tasks_3_execute_tests_unit_integration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_tasks_tasks_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_tasks_4_pre_pr_checklist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_tasks_tasks_pipeline_parity_readme_badges",
+      "target": "openspec_changes_pipeline_parity_and_readme_tasks_5_create_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_tasks_1_alinhamento_da_cifra_src_domain_cifra_py",
+      "target": "openspec_changes_pipeline_parity_and_readme_tasks_1_2_commit_grupo_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/pipeline-parity-and-readme/tasks.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_changes_pipeline_parity_and_readme_tasks_2_paridade_de_\u00e1udio_depend\u00eancias_requirements_txt_separator_py_drum_detector_py",
+      "target": "openspec_changes_pipeline_parity_and_readme_tasks_2_3_commit_grupo_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/schemas/genova-flow/templates/design.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -20975,5 +22836,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "dc9ec77775a7c589c4d6dd67990dccf7df18972a"
+  "built_at_commit": "c60dceccd9188c496fd398e643893f2cc0617830"
 }

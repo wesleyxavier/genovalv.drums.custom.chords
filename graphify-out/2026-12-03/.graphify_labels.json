@@ -37,5 +37,6 @@
   "35": "PipelineContext",
   "36": "._process_track",
   "37": "FakeStore",
-  "38": "DemucsSeparator"
+  "38": "DemucsSeparator",
+  "39": "__init__.py"
 }

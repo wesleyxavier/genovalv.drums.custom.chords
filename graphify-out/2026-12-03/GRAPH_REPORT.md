@@ -1,16 +1,16 @@
-# Graph Report - mvp-api-unificada  (2026-12-03)
+# Graph Report - pipeline-parity-and-readme  (2026-12-03)
 
 ## Corpus Check
-- 69 files · ~12,818 words
+- 75 files · ~16,351 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 526 nodes · 1496 edges · 39 communities (29 shown, 10 thin omitted)
-- Extraction: 79% EXTRACTED · 21% INFERRED · 0% AMBIGUOUS · INFERRED: 317 edges (avg confidence: 0.51)
+- 591 nodes · 1612 edges · 40 communities (31 shown, 9 thin omitted)
+- Extraction: 80% EXTRACTED · 20% INFERRED · 0% AMBIGUOUS · INFERRED: 323 edges (avg confidence: 0.51)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `dc9ec777`
+- Built from commit: `c60dcecc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -40,6 +40,7 @@
 - asgi.py
 - wsgi.py
 - 0001_initial.py
+- __init__.py
 - PipelineContext
 - ._process_track
 - FakeStore
@@ -48,17 +49,17 @@
 ## God Nodes (most connected - your core abstractions)
 1. `ProcessingJob` - 80 edges
 2. `PipelineContext` - 55 edges
-3. `TrackResult` - 53 edges
-4. `Bar` - 47 edges
-5. `LlmModel` - 44 edges
-6. `DrumEvent` - 44 edges
-7. `LyricSegment` - 43 edges
+3. `Bar` - 54 edges
+4. `LyricSegment` - 53 edges
+5. `TrackResult` - 53 edges
+6. `LlmModel` - 44 edges
+7. `DrumEvent` - 44 edges
 8. `JobStatus` - 32 edges
 9. `PipelineHandler` - 31 edges
 10. `ArtifactStore` - 27 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `FakeStore` --uses--> `ArtifactNotReadyError`  [INFERRED]
+- `InMemoryJobRepo` --uses--> `ArtifactNotReadyError`  [INFERRED]
   tests/unit/test_application_use_cases.py → src/application/exceptions.py
 - `TestJobsApiAndRepository` --uses--> `JobStatus`  [INFERRED]
   tests/integration/test_api_and_repository.py → src/domain/entities.py
@@ -72,31 +73,31 @@
 ## Import Cycles
 - None detected.
 
-## Communities (39 total, 10 thin omitted)
+## Communities (40 total, 9 thin omitted)
 
 ### Community 0 - "genovalv.drums.custom.chords — Instruções para Agentes de IA"
-Cohesion: 0.12
-Nodes (15): Comandos, Convenções, Fluxo de especificação, genovalv.drums.custom.chords — Instruções para Agentes de IA, Propósito, Regras de operação, Restrições, Stack (+7 more)
+Cohesion: 0.07
+Nodes (26): Comandos, Convenções, Fluxo de especificação, genovalv.drums.custom.chords — Instruções para Agentes de IA, Propósito, Regras de operação, Restrições, Stack (+18 more)
 
 ### Community 1 - "genovalv.drums.custom.chords"
-Cohesion: 0.09
-Nodes (37): Enum, LlmReviewer, build_deterministic_cifra(), extract_drum_codes(), find_bar_for_time(), is_valid_llm_review(), Bar, DrumEvent (+29 more)
+Cohesion: 0.10
+Nodes (31): Enum, _build_annotation_line(), build_deterministic_cifra(), _codes_in_window(), extract_drum_codes(), find_bar_for_time(), is_valid_llm_review(), _resolve_col() (+23 more)
 
 ### Community 2 - "main"
-Cohesion: 0.06
-Nodes (36): APIView, FileResponse, LookupError, Request, Response, ArtifactNotReadyError, Raised when a requested job or track does not exist., Raised when a requested artifact has not been generated yet. (+28 more)
+Cohesion: 0.05
+Nodes (30): APIView, FileResponse, LookupError, Request, Response, ArtifactNotReadyError, Raised when a requested job or track does not exist., Raised when a requested artifact has not been generated yet. (+22 more)
 
 ### Community 3 - "asgi.py"
 Cohesion: 0.11
 Nodes (16): datetime, JobStatus, utc_now(), InvalidStateTransitionError, Raised when a job attempts an invalid lifecycle state transition., CompletedState, FailedState, JobState (+8 more)
 
 ### Community 6 - "wsgi.py"
-Cohesion: 0.21
-Nodes (4): LocalArtifactStore, LocalPathValidator, Any, Path
+Cohesion: 0.20
+Nodes (9): ADDED Requirements, Delta Spec: Pipeline Parity & README Badges, Requirement: Alinhamento horizontal por palavra e silêncio vocal na cifra, Requirement: Refinamento de detecção por decaimento/choke, Requirement: Reuso de stems pré-separados, Scenario: Ataque curto vs sustentado na banda de pratos, Scenario: Segmento com palavras e mudança de padrão no meio da frase, Scenario: Segmento sem alteração de código (+1 more)
 
 ### Community 7 - "__init__.py"
-Cohesion: 0.13
-Nodes (14): APITestCase, BaseCommand, SourceType, TrackResult, SystemPreflightChecker, Meta, ProcessingJobModel, TrackResultModel (+6 more)
+Cohesion: 0.07
+Nodes (25): APITestCase, BaseCommand, Exception, JobRepository, TrackRepository, GetJobDetailUseCase, GetJobHistoryUseCase, Any (+17 more)
 
 ### Community 8 - "ADDED Requirements"
 Cohesion: 0.13
@@ -135,40 +136,48 @@ Cohesion: 0.33
 Nodes (5): Context & Constraints, Contracts & Data Model, Design: [Change Name], Risks & Mitigations, Technical Decisions
 
 ### Community 17 - "ArtifactStore"
-Cohesion: 0.18
+Cohesion: 0.20
 Nodes (3): ArtifactStore, Any, Path
 
+### Community 19 - "main"
+Cohesion: 0.20
+Nodes (9): 0. Branch, 1.2 Commit Grupo 1, 1. Alinhamento da Cifra (`src/domain/cifra.py`), 2.3 Commit Grupo 2, 2. Paridade de Áudio & Dependências (`requirements.txt`, `separator.py`, `drum_detector.py`), 3. Execute Tests (Unit / Integration), 4. Pre-PR Checklist, 5. Create PR (+1 more)
+
+### Community 22 - "asgi.py"
+Cohesion: 0.29
+Nodes (6): Capabilities & Impact, Out of Scope, Proposal: Pipeline Parity & README Badges, Success Criteria, What Changes, Why
+
+### Community 23 - "wsgi.py"
+Cohesion: 0.33
+Nodes (5): Context & Constraints, Contracts & Data Model, Design: Pipeline Parity & README Badges, Risks & Mitigations, Technical Decisions
+
 ### Community 35 - "PipelineContext"
-Cohesion: 0.09
-Nodes (23): Protocol, DetectDrumsHandler, Any, Path, SeparateVocalsHandler, TempoCompassoHandler, TranscribeHandler, _param_hash() (+15 more)
+Cohesion: 0.08
+Nodes (36): Protocol, DetectDrumsHandler, Any, Path, SeparateVocalsHandler, TempoCompassoHandler, TranscribeHandler, _param_hash() (+28 more)
 
 ### Community 36 - "._process_track"
-Cohesion: 0.16
-Nodes (8): CompletedProcess, Exception, RuntimeError, Any, Path, sanitize_folder_name(), Path, YtDlpDownloader
-
-### Community 38 - "DemucsSeparator"
-Cohesion: 0.43
-Nodes (3): normalize_bitrate(), DemucsSeparator, Path
+Cohesion: 0.09
+Nodes (14): CompletedProcess, RuntimeError, normalize_bitrate(), Path, YtDlpDownloader, FfmpegNumpyDrumDetector, Any, Path (+6 more)
 
 ## Knowledge Gaps
-- **67 isolated node(s):** `Migration`, `Meta`, `Propósito`, `Stack`, `Comandos` (+62 more)
+- **95 isolated node(s):** `Migration`, `Meta`, `Propósito`, `Stack`, `Comandos` (+90 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **10 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `ProcessingJob` connect `main` to `genovalv.drums.custom.chords`, `asgi.py`, `PipelineContext`, `._process_track`, `FakeStore`, `__init__.py`, `ArtifactStore`?**
-  _High betweenness centrality (0.122) - this node is a cross-community bridge._
-- **Why does `PipelineContext` connect `PipelineContext` to `genovalv.drums.custom.chords`, `main`, `._process_track`, `ArtifactStore`, `FakeArtifactStore`?**
-  _High betweenness centrality (0.065) - this node is a cross-community bridge._
-- **Why does `TrackResult` connect `__init__.py` to `genovalv.drums.custom.chords`, `main`, `PipelineContext`, `._process_track`, `asgi.py`, `FakeStore`, `ArtifactStore`?**
-  _High betweenness centrality (0.063) - this node is a cross-community bridge._
+- **Why does `ProcessingJob` connect `__init__.py` to `genovalv.drums.custom.chords`, `main`, `asgi.py`, `PipelineContext`, `ArtifactStore`?**
+  _High betweenness centrality (0.101) - this node is a cross-community bridge._
+- **Why does `PipelineContext` connect `PipelineContext` to `ArtifactStore`, `FakeArtifactStore`, `genovalv.drums.custom.chords`, `__init__.py`?**
+  _High betweenness centrality (0.054) - this node is a cross-community bridge._
+- **Why does `TrackResult` connect `__init__.py` to `genovalv.drums.custom.chords`, `main`, `asgi.py`, `PipelineContext`, `ArtifactStore`?**
+  _High betweenness centrality (0.052) - this node is a cross-community bridge._
 - **Are the 35 inferred relationships involving `ProcessingJob` (e.g. with `ArtifactStore` and `AudioSeparator`) actually correct?**
   _`ProcessingJob` has 35 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 12 inferred relationships involving `PipelineContext` (e.g. with `DetectDrumsHandler` and `SeparateVocalsHandler`) actually correct?**
   _`PipelineContext` has 12 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 29 inferred relationships involving `TrackResult` (e.g. with `ArtifactStore` and `AudioSeparator`) actually correct?**
-  _`TrackResult` has 29 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 27 inferred relationships involving `Bar` (e.g. with `DetectDrumsHandler` and `SeparateVocalsHandler`) actually correct?**
-  _`Bar` has 27 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 28 inferred relationships involving `Bar` (e.g. with `DetectDrumsHandler` and `SeparateVocalsHandler`) actually correct?**
+  _`Bar` has 28 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 28 inferred relationships involving `LyricSegment` (e.g. with `DetectDrumsHandler` and `SeparateVocalsHandler`) actually correct?**
+  _`LyricSegment` has 28 INFERRED edges - model-reasoned connections that need verification._
