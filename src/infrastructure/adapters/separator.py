@@ -9,6 +9,10 @@ from pathlib import Path
 from src.domain.submission import normalize_bitrate
 
 
+def _is_non_empty(path: Path) -> bool:
+    return path.is_file() and path.stat().st_size > 0
+
+
 class DemucsSeparator:
     def __init__(self, model: str = "htdemucs", bitrate: int = 320) -> None:
         self._model = model
@@ -23,13 +27,28 @@ class DemucsSeparator:
         export_drums: Path,
         export_no_drums: Path,
     ) -> None:
-        with tempfile.TemporaryDirectory(prefix="demucs_") as tmp:
-            base = self._run_demucs(input_mp3, Path(tmp))
-            shutil.copy2(base / "vocals.mp3", vocals_out)
-            shutil.copy2(base / "drums.mp3", drums_out)
-            self._write_no_drums(base, no_drums_out)
+        for dst in (vocals_out, drums_out, no_drums_out, export_drums, export_no_drums):
+            dst.parent.mkdir(parents=True, exist_ok=True)
 
-        export_drums.parent.mkdir(parents=True, exist_ok=True)
+        pre_dir = input_mp3.parent / "separated" / self._model / input_mp3.stem
+        pre_vocals = pre_dir / "vocals.mp3"
+        pre_drums = pre_dir / "drums.mp3"
+        pre_no_drums = pre_dir / "no_drums.mp3"
+
+        if _is_non_empty(pre_vocals) and _is_non_empty(pre_drums) and _is_non_empty(pre_no_drums):
+            shutil.copy2(pre_vocals, vocals_out)
+            shutil.copy2(pre_drums, drums_out)
+            shutil.copy2(pre_no_drums, no_drums_out)
+        else:
+            with tempfile.TemporaryDirectory(prefix="demucs_") as tmp:
+                base = self._run_demucs(input_mp3, Path(tmp))
+                shutil.copy2(pre_vocals if _is_non_empty(pre_vocals) else base / "vocals.mp3", vocals_out)
+                shutil.copy2(pre_drums if _is_non_empty(pre_drums) else base / "drums.mp3", drums_out)
+                if _is_non_empty(pre_no_drums):
+                    shutil.copy2(pre_no_drums, no_drums_out)
+                else:
+                    self._write_no_drums(base, no_drums_out)
+
         shutil.copy2(drums_out, export_drums)
         shutil.copy2(no_drums_out, export_no_drums)
 
@@ -48,10 +67,10 @@ class DemucsSeparator:
         return drums_file.parent
 
     def _write_no_drums(self, base: Path, dest: Path) -> None:
-        if (base / "no_drums.mp3").is_file():
+        if _is_non_empty(base / "no_drums.mp3"):
             shutil.copy2(base / "no_drums.mp3", dest)
             return
-        sources = [base / name for name in ("bass.mp3", "other.mp3", "vocals.mp3") if (base / name).is_file()]
+        sources = [base / name for name in ("bass.mp3", "other.mp3", "vocals.mp3") if _is_non_empty(base / name)]
         cmd = ["ffmpeg", "-y"]
         for src in sources:
             cmd.extend(["-i", str(src)])
