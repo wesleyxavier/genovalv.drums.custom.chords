@@ -20,3 +20,6 @@ htmlcov/
 
 worktrees/
 graphify-out/cache/
+db.sqlite3
+work/
+out/

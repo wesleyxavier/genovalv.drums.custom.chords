@@ -1,6 +1,6 @@
 # PRD — genovalv.drums.custom.chords
 
-> **Tipo:** PRD inicial · **Data:** 2026-12-03 · **Status:** Aguardando implementação
+> **Tipo:** PRD inicial · **Data:** 2026-12-03 · **Status:** Implementada
 > **Fluxo alvo:** OpenSpec (pendente `openspec init` por ausência do pacote `@fission-ai/openspec`)
 
 ## 1. Resumo & Dor

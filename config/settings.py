@@ -37,7 +37,12 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'rest_framework',
+    'src.infrastructure.apps.InfrastructureConfig',
+    'src.interfaces.apps.InterfacesConfig',
 ]
+
+LLM_API_URL = 'http://localhost:11435/v1/chat/completions'
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',

@@ -1,13 +1,18 @@
-# Graph Report - genovalv.drums.custom.chords  (2026-12-03)
+# Graph Report - mvp-api-unificada  (2026-12-03)
 
 ## Corpus Check
-- 17 files · ~5,079 words
+- 69 files · ~12,818 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 111 nodes · 95 edges · 17 communities (12 shown, 5 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
+- 526 nodes · 1496 edges · 39 communities (29 shown, 10 thin omitted)
+- Extraction: 79% EXTRACTED · 21% INFERRED · 0% AMBIGUOUS · INFERRED: 317 edges (avg confidence: 0.51)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `dc9ec777`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - genovalv.drums.custom.chords — Instruções para Agentes de IA
@@ -17,6 +22,7 @@
 - settings.py
 - urls.py
 - wsgi.py
+- __init__.py
 - ADDED Requirements
 - Tasks: MVP API Unificada
 - PRD — genovalv.drums.custom.chords
@@ -26,34 +32,71 @@
 - Proposal: [Change Name]
 - Design: MVP API Unificada
 - Design: [Change Name]
+- ArtifactStore
+- FakeArtifactStore
+- main
+- InfrastructureConfig
+- InterfacesConfig
+- asgi.py
+- wsgi.py
+- 0001_initial.py
+- PipelineContext
+- ._process_track
+- FakeStore
+- DemucsSeparator
 
 ## God Nodes (most connected - your core abstractions)
-1. `Tasks: MVP API Unificada` - 9 edges
-2. `genovalv.drums.custom.chords — Instruções para Agentes de IA` - 8 edges
-3. `Tasks: [Change Name]` - 7 edges
-4. `PRD — genovalv.drums.custom.chords` - 6 edges
-5. `Proposal: MVP API Unificada (DrumsCustomChords)` - 6 edges
-6. `Proposal: [Change Name]` - 6 edges
-7. `genovalv.drums.custom.chords` - 5 edges
-8. `5. Specs Funcionais (Atômicas)` - 5 edges
-9. `Design: MVP API Unificada` - 5 edges
-10. `ADDED Requirements` - 5 edges
+1. `ProcessingJob` - 80 edges
+2. `PipelineContext` - 55 edges
+3. `TrackResult` - 53 edges
+4. `Bar` - 47 edges
+5. `LlmModel` - 44 edges
+6. `DrumEvent` - 44 edges
+7. `LyricSegment` - 43 edges
+8. `JobStatus` - 32 edges
+9. `PipelineHandler` - 31 edges
+10. `ArtifactStore` - 27 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `FakeStore` --uses--> `ArtifactNotReadyError`  [INFERRED]
+  tests/unit/test_application_use_cases.py → src/application/exceptions.py
+- `TestJobsApiAndRepository` --uses--> `JobStatus`  [INFERRED]
+  tests/integration/test_api_and_repository.py → src/domain/entities.py
+- `FakeDownloader` --uses--> `JobStatus`  [INFERRED]
+  tests/unit/test_application_use_cases.py → src/domain/entities.py
+- `FakePathValidator` --uses--> `JobStatus`  [INFERRED]
+  tests/unit/test_application_use_cases.py → src/domain/entities.py
+- `FakePipeline` --uses--> `JobStatus`  [INFERRED]
+  tests/unit/test_application_use_cases.py → src/domain/entities.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (17 total, 5 thin omitted)
+## Communities (39 total, 10 thin omitted)
 
 ### Community 0 - "genovalv.drums.custom.chords — Instruções para Agentes de IA"
-Cohesion: 0.25
-Nodes (8): Comandos, Convenções, Fluxo de especificação, genovalv.drums.custom.chords — Instruções para Agentes de IA, Propósito, Regras de operação, Restrições, Stack
+Cohesion: 0.12
+Nodes (15): Comandos, Convenções, Fluxo de especificação, genovalv.drums.custom.chords — Instruções para Agentes de IA, Propósito, Regras de operação, Restrições, Stack (+7 more)
 
 ### Community 1 - "genovalv.drums.custom.chords"
-Cohesion: 0.29
-Nodes (5): Como executar, genovalv.drums.custom.chords, Objetivo, Regras de domínio, Stack
+Cohesion: 0.09
+Nodes (37): Enum, LlmReviewer, build_deterministic_cifra(), extract_drum_codes(), find_bar_for_time(), is_valid_llm_review(), Bar, DrumEvent (+29 more)
+
+### Community 2 - "main"
+Cohesion: 0.06
+Nodes (36): APIView, FileResponse, LookupError, Request, Response, ArtifactNotReadyError, Raised when a requested job or track does not exist., Raised when a requested artifact has not been generated yet. (+28 more)
+
+### Community 3 - "asgi.py"
+Cohesion: 0.11
+Nodes (16): datetime, JobStatus, utc_now(), InvalidStateTransitionError, Raised when a job attempts an invalid lifecycle state transition., CompletedState, FailedState, JobState (+8 more)
+
+### Community 6 - "wsgi.py"
+Cohesion: 0.21
+Nodes (4): LocalArtifactStore, LocalPathValidator, Any, Path
+
+### Community 7 - "__init__.py"
+Cohesion: 0.13
+Nodes (14): APITestCase, BaseCommand, SourceType, TrackResult, SystemPreflightChecker, Meta, ProcessingJobModel, TrackResultModel (+6 more)
 
 ### Community 8 - "ADDED Requirements"
 Cohesion: 0.13
@@ -91,19 +134,41 @@ Nodes (5): Context & Constraints, Contracts & Data Model, Design: MVP API Unific
 Cohesion: 0.33
 Nodes (5): Context & Constraints, Contracts & Data Model, Design: [Change Name], Risks & Mitigations, Technical Decisions
 
+### Community 17 - "ArtifactStore"
+Cohesion: 0.18
+Nodes (3): ArtifactStore, Any, Path
+
+### Community 35 - "PipelineContext"
+Cohesion: 0.09
+Nodes (23): Protocol, DetectDrumsHandler, Any, Path, SeparateVocalsHandler, TempoCompassoHandler, TranscribeHandler, _param_hash() (+15 more)
+
+### Community 36 - "._process_track"
+Cohesion: 0.16
+Nodes (8): CompletedProcess, Exception, RuntimeError, Any, Path, sanitize_folder_name(), Path, YtDlpDownloader
+
+### Community 38 - "DemucsSeparator"
+Cohesion: 0.43
+Nodes (3): normalize_bitrate(), DemucsSeparator, Path
+
 ## Knowledge Gaps
-- **63 isolated node(s):** `Propósito`, `Stack`, `Comandos`, `Regras de operação`, `Fluxo de especificação` (+58 more)
+- **67 isolated node(s):** `Migration`, `Meta`, `Propósito`, `Stack`, `Comandos` (+62 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **10 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `genovalv.drums.custom.chords — Instruções para Agentes de IA` connect `genovalv.drums.custom.chords — Instruções para Agentes de IA` to `genovalv.drums.custom.chords`?**
-  _High betweenness centrality (0.012) - this node is a cross-community bridge._
-- **What connects `ASGI config for config project.  It exposes the ASGI callable as a module-leve`, `Django settings for config project.  Generated by 'django-admin startproject'`, `URL configuration for config project.  The `urlpatterns` list routes URLs to v` to the rest of the system?**
-  _68 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `ADDED Requirements` be split into smaller, more focused modules?**
-  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
-- **Should `Tasks: MVP API Unificada` be split into smaller, more focused modules?**
-  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
+- **Why does `ProcessingJob` connect `main` to `genovalv.drums.custom.chords`, `asgi.py`, `PipelineContext`, `._process_track`, `FakeStore`, `__init__.py`, `ArtifactStore`?**
+  _High betweenness centrality (0.122) - this node is a cross-community bridge._
+- **Why does `PipelineContext` connect `PipelineContext` to `genovalv.drums.custom.chords`, `main`, `._process_track`, `ArtifactStore`, `FakeArtifactStore`?**
+  _High betweenness centrality (0.065) - this node is a cross-community bridge._
+- **Why does `TrackResult` connect `__init__.py` to `genovalv.drums.custom.chords`, `main`, `PipelineContext`, `._process_track`, `asgi.py`, `FakeStore`, `ArtifactStore`?**
+  _High betweenness centrality (0.063) - this node is a cross-community bridge._
+- **Are the 35 inferred relationships involving `ProcessingJob` (e.g. with `ArtifactStore` and `AudioSeparator`) actually correct?**
+  _`ProcessingJob` has 35 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 12 inferred relationships involving `PipelineContext` (e.g. with `DetectDrumsHandler` and `SeparateVocalsHandler`) actually correct?**
+  _`PipelineContext` has 12 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 29 inferred relationships involving `TrackResult` (e.g. with `ArtifactStore` and `AudioSeparator`) actually correct?**
+  _`TrackResult` has 29 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 27 inferred relationships involving `Bar` (e.g. with `DetectDrumsHandler` and `SeparateVocalsHandler`) actually correct?**
+  _`Bar` has 27 INFERRED edges - model-reasoned connections that need verification._
