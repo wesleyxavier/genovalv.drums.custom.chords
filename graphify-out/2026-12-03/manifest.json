@@ -1,0 +1,47 @@
+{
+  "config/__init__.py": {
+    "mtime": 1796315548.073445,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "config/asgi.py": {
+    "mtime": 1796315548.0488904,
+    "ast_hash": "fe1f8a620b4625a67f5170afff107f2f",
+    "semantic_hash": ""
+  },
+  "config/settings.py": {
+    "mtime": 1796315548.0589192,
+    "ast_hash": "41c97ee4bcee3ad177ef5234313b9d0f",
+    "semantic_hash": ""
+  },
+  "config/urls.py": {
+    "mtime": 1796315548.0669353,
+    "ast_hash": "01b4144d6ddf70f9ea02a60eab31fd5c",
+    "semantic_hash": ""
+  },
+  "config/wsgi.py": {
+    "mtime": 1796315548.0724444,
+    "ast_hash": "47e8d37297083cfe8255d1d07343b06e",
+    "semantic_hash": ""
+  },
+  "manage.py": {
+    "mtime": 1796315548.0418525,
+    "ast_hash": "747c8c1f612fb07e1ea90758e5c3b6ad",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1796315562.5092535,
+    "ast_hash": "47114afd91d5c1fa63c64a8dcb1d7f15",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796315563.4307146,
+    "ast_hash": "1e4e8b5dcc7d47371ffc40ae194ec6a8",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1796315548.6156,
+    "ast_hash": "123ee0d9008b626e5c37fa16b45a77ac",
+    "semantic_hash": ""
+  }
+}

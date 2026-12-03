@@ -1,0 +1,102 @@
+{
+  "config/__init__.py": {
+    "mtime": 1796315548.073445,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "config/asgi.py": {
+    "mtime": 1796315548.0488904,
+    "ast_hash": "fe1f8a620b4625a67f5170afff107f2f",
+    "semantic_hash": ""
+  },
+  "config/settings.py": {
+    "mtime": 1796315548.0589192,
+    "ast_hash": "41c97ee4bcee3ad177ef5234313b9d0f",
+    "semantic_hash": ""
+  },
+  "config/urls.py": {
+    "mtime": 1796315548.0669353,
+    "ast_hash": "01b4144d6ddf70f9ea02a60eab31fd5c",
+    "semantic_hash": ""
+  },
+  "config/wsgi.py": {
+    "mtime": 1796315548.0724444,
+    "ast_hash": "47e8d37297083cfe8255d1d07343b06e",
+    "semantic_hash": ""
+  },
+  "manage.py": {
+    "mtime": 1796315548.0418525,
+    "ast_hash": "747c8c1f612fb07e1ea90758e5c3b6ad",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1796315562.5092535,
+    "ast_hash": "47114afd91d5c1fa63c64a8dcb1d7f15",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796315563.4307146,
+    "ast_hash": "1e4e8b5dcc7d47371ffc40ae194ec6a8",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1796315548.6156,
+    "ast_hash": "123ee0d9008b626e5c37fa16b45a77ac",
+    "semantic_hash": ""
+  },
+  "docs/prd/genovalv-drums-custom-chords.md": {
+    "mtime": 1796316455.446708,
+    "ast_hash": "16e446adb48eef0c382ec99249c633d3",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-api-unificada/design.md": {
+    "mtime": 1796316978.05473,
+    "ast_hash": "01e251aa3edcb431f5783d9dcc006a45",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-api-unificada/proposal.md": {
+    "mtime": 1796316975.8378763,
+    "ast_hash": "1e694ee03050031dc9be64b3c7c21319",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-api-unificada/specs/mvp-api-unificada/spec.md": {
+    "mtime": 1796316976.8543665,
+    "ast_hash": "2c3696a035acdd2676b4fb8553a016cb",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-api-unificada/tasks.md": {
+    "mtime": 1796316979.3149793,
+    "ast_hash": "af23397841fff4ff85e019ece3cd1991",
+    "semantic_hash": ""
+  },
+  "openspec/config.yaml": {
+    "mtime": 1796316787.7012184,
+    "ast_hash": "ece1d5b27c5f8b59fcbb3d2706760c11",
+    "semantic_hash": ""
+  },
+  "openspec/schemas/genova-flow/schema.yaml": {
+    "mtime": 1796316726.0955791,
+    "ast_hash": "e873f267b2e3e914a8eb057fad42ff2d",
+    "semantic_hash": ""
+  },
+  "openspec/schemas/genova-flow/templates/design.md": {
+    "mtime": 1796311156.0165367,
+    "ast_hash": "036e4074399cb147413e86f82c16c81b",
+    "semantic_hash": ""
+  },
+  "openspec/schemas/genova-flow/templates/proposal.md": {
+    "mtime": 1796316392.5370595,
+    "ast_hash": "fd31613b1cafd510f947f40ca5c5e00b",
+    "semantic_hash": ""
+  },
+  "openspec/schemas/genova-flow/templates/spec.md": {
+    "mtime": 1796311155.0143347,
+    "ast_hash": "047b03f75e85200c6eb9adb6a79cf739",
+    "semantic_hash": ""
+  },
+  "openspec/schemas/genova-flow/templates/tasks.md": {
+    "mtime": 1796316727.1092074,
+    "ast_hash": "72907bb9381877a747a60da62d8e3980",
+    "semantic_hash": ""
+  }
+}

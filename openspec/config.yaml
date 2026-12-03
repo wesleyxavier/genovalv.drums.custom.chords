@@ -1,0 +1,4 @@
+schema: genova-flow
+context: |
+  API Python com Django + DRF, SQLite e Arquitetura Limpa (domain, application, infrastructure, interfaces).
+  Execucao sequencial na GPU (12 GB VRAM) via worker unico (manage.py runworker), sem Docker.

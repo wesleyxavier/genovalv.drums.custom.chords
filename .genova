@@ -1,0 +1,76 @@
+{
+    "generator":  "genova-new-project",
+    "generator_version":  "1.2.0",
+    "generated_at":  "2026-12-03",
+    "ai_model":  "gemini-4-hydrogen",
+    "backfill":  false,
+    "stack":  [
+                  "python"
+              ],
+    "spec_flow":  "openspec",
+    "docker":  false,
+    "hook":  true,
+    "remote_provider":  "github",
+    "decisions":  {
+                      "git":  {
+                                  "status":  "criado",
+                                  "branch_inicial":  "main",
+                                  "develop":  false
+                              },
+                      "gitignore":  {
+                                        "status":  "criado",
+                                        "blocos":  [
+                                                       "python",
+                                                       "_common"
+                                                   ]
+                                    },
+                      "hook":  {
+                                   "status":  "criado"
+                               },
+                      "spec_flow":  {
+                                        "status":  "pendente",
+                                        "valor":  "openspec"
+                                    },
+                      "stack":  {
+                                    "status":  "criado",
+                                    "valor":  [
+                                                  "python"
+                                              ]
+                                },
+                      "scaffold":  {
+                                       "status":  "criado",
+                                       "comando":  "django-admin startproject config .",
+                                       "framework":  "django"
+                                   },
+                      "docker":  {
+                                     "status":  "ignorado"
+                                 },
+                      "agents_md":  {
+                                        "status":  "criado"
+                                    },
+                      "readme":  {
+                                     "status":  "criado"
+                                 },
+                      "graphifyignore":  {
+                                             "status":  "criado",
+                                             "blocos":  [
+                                                            "python",
+                                                            "_common"
+                                                        ]
+                                         },
+                      "graphify":  {
+                                       "status":  "criado",
+                                       "grafo_gerado":  true
+                                   },
+                      "commit_inicial":  {
+                                             "status":  "pendente"
+                                         },
+                      "push":  {
+                                   "status":  "pendente"
+                               },
+                      "remote_provider":  {
+                                              "status":  "criado",
+                                              "provedor":  "github"
+                                          }
+                  }
+}
