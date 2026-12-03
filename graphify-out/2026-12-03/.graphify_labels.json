@@ -33,5 +33,9 @@
   "31": "__init__.py",
   "32": "__init__.py",
   "33": "__init__.py",
-  "34": "__init__.py"
+  "34": "__init__.py",
+  "35": "PipelineContext",
+  "36": "._process_track",
+  "37": "FakeStore",
+  "38": "DemucsSeparator"
 }
