@@ -160,7 +160,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_application_exceptions_resourcenotfounderror",
-      "community": 2,
+      "community": 7,
       "norm_label": "resourcenotfounderror"
     },
     {
@@ -170,7 +170,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "lookuperror",
-      "community": 2,
+      "community": 7,
       "norm_label": "lookuperror"
     },
     {
@@ -200,7 +200,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "src_application_exceptions_rationale_2",
-      "community": 2,
+      "community": 7,
       "norm_label": "raised when a requested job or track does not exist."
     },
     {
@@ -360,7 +360,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "src_application_pipeline_audio_handlers_transcribehandler_load_from_cache",
-      "community": 35,
+      "community": 1,
       "norm_label": "._load_from_cache()"
     },
     {
@@ -840,7 +840,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository",
-      "community": 7,
+      "community": 40,
       "norm_label": "jobrepository"
     },
     {
@@ -860,7 +860,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository_save",
-      "community": 7,
+      "community": 40,
       "norm_label": ".save()"
     },
     {
@@ -870,7 +870,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository_get_by_id",
-      "community": 7,
+      "community": 40,
       "norm_label": ".get_by_id()"
     },
     {
@@ -880,7 +880,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository_list_jobs",
-      "community": 7,
+      "community": 40,
       "norm_label": ".list_jobs()"
     },
     {
@@ -890,7 +890,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository_next_pending",
-      "community": 7,
+      "community": 40,
       "norm_label": ".next_pending()"
     },
     {
@@ -900,7 +900,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "src_application_ports_jobrepository_list_running",
-      "community": 7,
+      "community": 40,
       "norm_label": ".list_running()"
     },
     {
@@ -950,7 +950,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "src_application_ports_pathvalidator",
-      "community": 35,
+      "community": 40,
       "norm_label": "pathvalidator"
     },
     {
@@ -960,7 +960,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "src_application_ports_pathvalidator_exists",
-      "community": 35,
+      "community": 40,
       "norm_label": ".exists()"
     },
     {
@@ -970,7 +970,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "src_application_ports_pathvalidator_is_dir",
-      "community": 35,
+      "community": 40,
       "norm_label": ".is_dir()"
     },
     {
@@ -980,7 +980,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "src_application_ports_pathvalidator_is_file",
-      "community": 35,
+      "community": 40,
       "norm_label": ".is_file()"
     },
     {
@@ -990,7 +990,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "src_application_ports_preflightchecker",
-      "community": 35,
+      "community": 40,
       "norm_label": "preflightchecker"
     },
     {
@@ -1000,7 +1000,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "src_application_ports_preflightchecker_check",
-      "community": 35,
+      "community": 40,
       "norm_label": ".check()"
     },
     {
@@ -1010,7 +1010,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "src_application_ports_playlistdownloader",
-      "community": 35,
+      "community": 40,
       "norm_label": "playlistdownloader"
     },
     {
@@ -1020,7 +1020,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "src_application_ports_playlistdownloader_download",
-      "community": 17,
+      "community": 40,
       "norm_label": ".download()"
     },
     {
@@ -1070,7 +1070,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "src_application_ports_lyricstranscriber_transcribe",
-      "community": 35,
+      "community": 17,
       "norm_label": ".transcribe()"
     },
     {
@@ -1090,7 +1090,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "src_application_ports_beattracker_analyze",
-      "community": 35,
+      "community": 17,
       "norm_label": ".analyze()"
     },
     {
@@ -1140,7 +1140,7 @@
       "source_location": "L69",
       "_origin": "ast",
       "id": "src_application_ports_llmreviewer_review",
-      "community": 35,
+      "community": 40,
       "norm_label": ".review()"
     },
     {
@@ -1290,7 +1290,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "src_application_use_cases_download_artifact_downloadartifactusecase_init",
-      "community": 17,
+      "community": 7,
       "norm_label": ".__init__()"
     },
     {
@@ -1340,7 +1340,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "src_application_use_cases_query_jobs_getjobhistoryusecase_init",
-      "community": 7,
+      "community": 40,
       "norm_label": ".__init__()"
     },
     {
@@ -1390,7 +1390,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker",
-      "community": 7,
+      "community": 40,
       "norm_label": "run_worker.py"
     },
     {
@@ -1400,7 +1400,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase",
-      "community": 7,
+      "community": 40,
       "norm_label": "runworkerusecase"
     },
     {
@@ -1410,7 +1410,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_init",
-      "community": 7,
+      "community": 40,
       "norm_label": ".__init__()"
     },
     {
@@ -1420,7 +1420,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_recover_stale_jobs",
-      "community": 7,
+      "community": 40,
       "norm_label": ".recover_stale_jobs()"
     },
     {
@@ -1430,7 +1430,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_process_next",
-      "community": 7,
+      "community": 40,
       "norm_label": ".process_next()"
     },
     {
@@ -1440,7 +1440,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_process_track",
-      "community": 7,
+      "community": 40,
       "norm_label": "._process_track()"
     },
     {
@@ -1450,7 +1450,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_py_path",
-      "community": 7,
+      "community": 40,
       "norm_label": "path"
     },
     {
@@ -1460,7 +1460,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_py_any",
-      "community": 7,
+      "community": 40,
       "norm_label": "any"
     },
     {
@@ -1470,7 +1470,7 @@
       "source_location": "L88",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_build_context",
-      "community": 7,
+      "community": 40,
       "norm_label": "._build_context()"
     },
     {
@@ -1480,7 +1480,7 @@
       "source_location": "L107",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_mark_track_completed",
-      "community": 7,
+      "community": 40,
       "norm_label": "._mark_track_completed()"
     },
     {
@@ -1490,7 +1490,7 @@
       "source_location": "L117",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_mark_track_failed",
-      "community": 7,
+      "community": 40,
       "norm_label": "._mark_track_failed()"
     },
     {
@@ -1500,7 +1500,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "exception",
-      "community": 7,
+      "community": 40,
       "norm_label": "exception"
     },
     {
@@ -1510,7 +1510,7 @@
       "source_location": "L124",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_resolve_targets",
-      "community": 7,
+      "community": 40,
       "norm_label": "._resolve_targets()"
     },
     {
@@ -1520,7 +1520,7 @@
       "source_location": "L140",
       "_origin": "ast",
       "id": "src_application_use_cases_run_worker_runworkerusecase_append_playlist_targets",
-      "community": 7,
+      "community": 40,
       "norm_label": "._append_playlist_targets()"
     },
     {
@@ -1530,7 +1530,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_application_use_cases_submit_job",
-      "community": 1,
+      "community": 40,
       "norm_label": "submit_job.py"
     },
     {
@@ -1540,7 +1540,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "src_application_use_cases_submit_job_submitjobusecase",
-      "community": 2,
+      "community": 40,
       "norm_label": "submitjobusecase"
     },
     {
@@ -1550,7 +1550,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "src_application_use_cases_submit_job_submitjobusecase_init",
-      "community": 35,
+      "community": 40,
       "norm_label": ".__init__()"
     },
     {
@@ -1560,7 +1560,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "src_application_use_cases_submit_job_submitjobusecase_execute",
-      "community": 2,
+      "community": 40,
       "norm_label": ".execute()"
     },
     {
@@ -1570,7 +1570,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "src_application_use_cases_submit_job_submitjobusecase_validate_local_paths",
-      "community": 2,
+      "community": 40,
       "norm_label": "._validate_local_paths()"
     },
     {
@@ -1720,7 +1720,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "str",
-      "community": 3,
+      "community": 40,
       "norm_label": "str"
     },
     {
@@ -1730,7 +1730,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "enum",
-      "community": 1,
+      "community": 40,
       "norm_label": "enum"
     },
     {
@@ -1740,7 +1740,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "src_domain_entities_sourcetype",
-      "community": 1,
+      "community": 40,
       "norm_label": "sourcetype"
     },
     {
@@ -1750,7 +1750,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "src_domain_entities_llmmodel",
-      "community": 35,
+      "community": 40,
       "norm_label": "llmmodel"
     },
     {
@@ -1780,7 +1780,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "src_domain_entities_bar",
-      "community": 35,
+      "community": 1,
       "norm_label": "bar"
     },
     {
@@ -1790,7 +1790,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "src_domain_entities_drumevent",
-      "community": 35,
+      "community": 1,
       "norm_label": "drumevent"
     },
     {
@@ -1820,7 +1820,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "src_domain_entities_lyricsegment",
-      "community": 35,
+      "community": 1,
       "norm_label": "lyricsegment"
     },
     {
@@ -1840,7 +1840,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "src_domain_entities_processingjob",
-      "community": 7,
+      "community": 3,
       "norm_label": "processingjob"
     },
     {
@@ -1870,7 +1870,7 @@
       "source_location": "L117",
       "_origin": "ast",
       "id": "src_domain_entities_processingjob_start",
-      "community": 7,
+      "community": 3,
       "norm_label": ".start()"
     },
     {
@@ -1880,7 +1880,7 @@
       "source_location": "L120",
       "_origin": "ast",
       "id": "src_domain_entities_processingjob_complete",
-      "community": 7,
+      "community": 3,
       "norm_label": ".complete()"
     },
     {
@@ -1890,7 +1890,7 @@
       "source_location": "L123",
       "_origin": "ast",
       "id": "src_domain_entities_processingjob_fail",
-      "community": 7,
+      "community": 3,
       "norm_label": ".fail()"
     },
     {
@@ -1900,7 +1900,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_domain_exceptions",
-      "community": 1,
+      "community": 2,
       "norm_label": "exceptions.py"
     },
     {
@@ -1910,7 +1910,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_domain_exceptions_domainvalidationerror",
-      "community": 1,
+      "community": 2,
       "norm_label": "domainvalidationerror"
     },
     {
@@ -1920,7 +1920,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "valueerror",
-      "community": 3,
+      "community": 2,
       "norm_label": "valueerror"
     },
     {
@@ -1940,7 +1940,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "src_domain_exceptions_rationale_2",
-      "community": 1,
+      "community": 2,
       "norm_label": "raised when input data violates domain rules."
     },
     {
@@ -2250,7 +2250,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_domain_submission",
-      "community": 1,
+      "community": 40,
       "norm_label": "submission.py"
     },
     {
@@ -2260,7 +2260,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "src_domain_submission_is_url",
-      "community": 1,
+      "community": 40,
       "norm_label": "is_url()"
     },
     {
@@ -2270,7 +2270,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "src_domain_submission_sanitize_folder_name",
-      "community": 7,
+      "community": 40,
       "norm_label": "sanitize_folder_name()"
     },
     {
@@ -2290,7 +2290,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "src_domain_submission_normalize_mp3_list",
-      "community": 1,
+      "community": 40,
       "norm_label": "_normalize_mp3_list()"
     },
     {
@@ -2300,7 +2300,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "src_domain_submission_parse_submission",
-      "community": 1,
+      "community": 40,
       "norm_label": "parse_submission()"
     },
     {
@@ -2340,7 +2340,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_beat_tracker_librosabeattracker",
-      "community": 7,
+      "community": 1,
       "norm_label": "librosabeattracker"
     },
     {
@@ -2350,7 +2350,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_beat_tracker_librosabeattracker_analyze",
-      "community": 7,
+      "community": 1,
       "norm_label": ".analyze()"
     },
     {
@@ -2360,7 +2360,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_beat_tracker_py_path",
-      "community": 7,
+      "community": 1,
       "norm_label": "path"
     },
     {
@@ -2370,7 +2370,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_downloader",
-      "community": 36,
+      "community": 40,
       "norm_label": "downloader.py"
     },
     {
@@ -2450,7 +2450,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_drum_detector",
-      "community": 36,
+      "community": 1,
       "norm_label": "drum_detector.py"
     },
     {
@@ -2550,7 +2550,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_llm_reviewer",
-      "community": 36,
+      "community": 40,
       "norm_label": "llm_reviewer.py"
     },
     {
@@ -2560,7 +2560,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_llm_reviewer_llamacppreviewer",
-      "community": 36,
+      "community": 40,
       "norm_label": "llamacppreviewer"
     },
     {
@@ -2570,7 +2570,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_llm_reviewer_llamacppreviewer_init",
-      "community": 36,
+      "community": 40,
       "norm_label": ".__init__()"
     },
     {
@@ -2580,7 +2580,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_llm_reviewer_llamacppreviewer_review",
-      "community": 36,
+      "community": 40,
       "norm_label": ".review()"
     },
     {
@@ -2707,7 +2707,7 @@
       "label": "WhisperTranscriber",
       "file_type": "code",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L8",
+      "source_location": "L11",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_transcriber_whispertranscriber",
       "community": 1,
@@ -2717,7 +2717,7 @@
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L9",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_transcriber_whispertranscriber_init",
       "community": 1,
@@ -2727,7 +2727,7 @@
       "label": ".transcribe()",
       "file_type": "code",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L12",
+      "source_location": "L15",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_transcriber_whispertranscriber_transcribe",
       "community": 1,
@@ -2744,10 +2744,20 @@
       "norm_label": "path"
     },
     {
+      "label": "._decode_16k_mono()",
+      "file_type": "code",
+      "source_file": "src/infrastructure/adapters/transcriber.py",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "src_infrastructure_adapters_transcriber_whispertranscriber_decode_16k_mono",
+      "community": 1,
+      "norm_label": "._decode_16k_mono()"
+    },
+    {
       "label": "._to_segment()",
       "file_type": "code",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L22",
+      "source_location": "L40",
       "_origin": "ast",
       "id": "src_infrastructure_adapters_transcriber_whispertranscriber_to_segment",
       "community": 1,
@@ -2870,7 +2880,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "src_infrastructure_repositories_to_job_entity",
-      "community": 7,
+      "community": 3,
       "norm_label": "_to_job_entity()"
     },
     {
@@ -2900,7 +2910,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "src_infrastructure_repositories_djangojobrepository_save",
-      "community": 7,
+      "community": 3,
       "norm_label": ".save()"
     },
     {
@@ -2910,7 +2920,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "src_infrastructure_repositories_djangojobrepository_get_by_id",
-      "community": 7,
+      "community": 3,
       "norm_label": ".get_by_id()"
     },
     {
@@ -2920,7 +2930,7 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "src_infrastructure_repositories_djangojobrepository_list_jobs",
-      "community": 7,
+      "community": 3,
       "norm_label": ".list_jobs()"
     },
     {
@@ -2930,7 +2940,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "src_infrastructure_repositories_djangojobrepository_next_pending",
-      "community": 7,
+      "community": 3,
       "norm_label": ".next_pending()"
     },
     {
@@ -2940,7 +2950,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "src_infrastructure_repositories_djangojobrepository_list_running",
-      "community": 7,
+      "community": 3,
       "norm_label": ".list_running()"
     },
     {
@@ -2990,7 +3000,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_infrastructure_storage",
-      "community": 2,
+      "community": 7,
       "norm_label": "storage.py"
     },
     {
@@ -3000,7 +3010,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localpathvalidator",
-      "community": 2,
+      "community": 7,
       "norm_label": "localpathvalidator"
     },
     {
@@ -3010,7 +3020,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localpathvalidator_exists",
-      "community": 2,
+      "community": 7,
       "norm_label": ".exists()"
     },
     {
@@ -3020,7 +3030,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localpathvalidator_is_dir",
-      "community": 2,
+      "community": 7,
       "norm_label": ".is_dir()"
     },
     {
@@ -3030,7 +3040,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localpathvalidator_is_file",
-      "community": 2,
+      "community": 7,
       "norm_label": ".is_file()"
     },
     {
@@ -3040,7 +3050,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore",
-      "community": 2,
+      "community": 7,
       "norm_label": "localartifactstore"
     },
     {
@@ -3050,7 +3060,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_init",
-      "community": 2,
+      "community": 7,
       "norm_label": ".__init__()"
     },
     {
@@ -3060,7 +3070,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_infrastructure_storage_py_path",
-      "community": 2,
+      "community": 7,
       "norm_label": "path"
     },
     {
@@ -3070,7 +3080,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_work_dir",
-      "community": 2,
+      "community": 7,
       "norm_label": ".work_dir()"
     },
     {
@@ -3080,7 +3090,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_out_dir",
-      "community": 2,
+      "community": 7,
       "norm_label": ".out_dir()"
     },
     {
@@ -3090,7 +3100,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_load_dictionary",
-      "community": 2,
+      "community": 7,
       "norm_label": ".load_dictionary()"
     },
     {
@@ -3100,7 +3110,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_infrastructure_storage_py_any",
-      "community": 2,
+      "community": 7,
       "norm_label": "any"
     },
     {
@@ -3110,7 +3120,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_load_json",
-      "community": 2,
+      "community": 7,
       "norm_label": ".load_json()"
     },
     {
@@ -3120,7 +3130,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_save_json_atomic",
-      "community": 2,
+      "community": 7,
       "norm_label": ".save_json_atomic()"
     },
     {
@@ -3130,7 +3140,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_save_text_atomic",
-      "community": 2,
+      "community": 7,
       "norm_label": ".save_text_atomic()"
     },
     {
@@ -3140,7 +3150,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_append_log",
-      "community": 2,
+      "community": 7,
       "norm_label": ".append_log()"
     },
     {
@@ -3150,7 +3160,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_list_mp3s_in_dir",
-      "community": 2,
+      "community": 7,
       "norm_label": ".list_mp3s_in_dir()"
     },
     {
@@ -3160,7 +3170,7 @@
       "source_location": "L71",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_resolve_safe_output",
-      "community": 2,
+      "community": 7,
       "norm_label": ".resolve_safe_output()"
     },
     {
@@ -3170,7 +3180,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "src_infrastructure_storage_localartifactstore_file_exists_nonempty",
-      "community": 2,
+      "community": 7,
       "norm_label": ".file_exists_nonempty()"
     },
     {
@@ -3290,7 +3300,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_interfaces_serializers",
-      "community": 2,
+      "community": 7,
       "norm_label": "serializers.py"
     },
     {
@@ -3300,7 +3310,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "src_interfaces_serializers_jobsubmissionserializer",
-      "community": 2,
+      "community": 7,
       "norm_label": "jobsubmissionserializer"
     },
     {
@@ -3310,7 +3320,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_interfaces_urls",
-      "community": 2,
+      "community": 7,
       "norm_label": "urls.py"
     },
     {
@@ -3320,7 +3330,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_interfaces_views",
-      "community": 2,
+      "community": 7,
       "norm_label": "views.py"
     },
     {
@@ -3330,7 +3340,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "src_interfaces_views_serialize_job",
-      "community": 2,
+      "community": 7,
       "norm_label": "_serialize_job()"
     },
     {
@@ -3340,7 +3350,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "src_interfaces_views_serialize_track",
-      "community": 2,
+      "community": 7,
       "norm_label": "_serialize_track()"
     },
     {
@@ -3350,7 +3360,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "src_interfaces_views_joblistcreateview",
-      "community": 2,
+      "community": 7,
       "norm_label": "joblistcreateview"
     },
     {
@@ -3360,7 +3370,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apiview",
-      "community": 2,
+      "community": 7,
       "norm_label": "apiview"
     },
     {
@@ -3370,7 +3380,7 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "src_interfaces_views_joblistcreateview_get",
-      "community": 2,
+      "community": 7,
       "norm_label": ".get()"
     },
     {
@@ -3380,7 +3390,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "request",
-      "community": 2,
+      "community": 7,
       "norm_label": "request"
     },
     {
@@ -3390,7 +3400,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "response",
-      "community": 2,
+      "community": 7,
       "norm_label": "response"
     },
     {
@@ -3400,7 +3410,7 @@
       "source_location": "L71",
       "_origin": "ast",
       "id": "src_interfaces_views_joblistcreateview_post",
-      "community": 2,
+      "community": 7,
       "norm_label": ".post()"
     },
     {
@@ -3410,7 +3420,7 @@
       "source_location": "L101",
       "_origin": "ast",
       "id": "src_interfaces_views_jobdetailview",
-      "community": 2,
+      "community": 7,
       "norm_label": "jobdetailview"
     },
     {
@@ -3420,7 +3430,7 @@
       "source_location": "L102",
       "_origin": "ast",
       "id": "src_interfaces_views_jobdetailview_get",
-      "community": 2,
+      "community": 7,
       "norm_label": ".get()"
     },
     {
@@ -3430,7 +3440,7 @@
       "source_location": "L114",
       "_origin": "ast",
       "id": "src_interfaces_views_trackartifactdownloadview",
-      "community": 2,
+      "community": 7,
       "norm_label": "trackartifactdownloadview"
     },
     {
@@ -3440,7 +3450,7 @@
       "source_location": "L115",
       "_origin": "ast",
       "id": "src_interfaces_views_trackartifactdownloadview_get",
-      "community": 2,
+      "community": 7,
       "norm_label": ".get()"
     },
     {
@@ -3450,7 +3460,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "fileresponse",
-      "community": 2,
+      "community": 7,
       "norm_label": "fileresponse"
     },
     {
@@ -3499,7 +3509,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "id": "apitestcase",
+      "id": "tests_integration_test_api_and_repository_py_apitestcase",
       "community": 7,
       "norm_label": "apitestcase"
     },
@@ -3522,6 +3532,46 @@
       "id": "tests_integration_test_api_and_repository_testjobsapiandrepository_test_download_artifact_endpoint",
       "community": 7,
       "norm_label": ".test_download_artifact_endpoint()"
+    },
+    {
+      "label": "test_real_playlist_e2e.py",
+      "file_type": "code",
+      "source_file": "tests/integration/test_real_playlist_e2e.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_integration_test_real_playlist_e2e",
+      "community": 45,
+      "norm_label": "test_real_playlist_e2e.py"
+    },
+    {
+      "label": "TestRealPlaylistE2E",
+      "file_type": "code",
+      "source_file": "tests/integration/test_real_playlist_e2e.py",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "tests_integration_test_real_playlist_e2e_testrealplayliste2e",
+      "community": 45,
+      "norm_label": "testrealplayliste2e"
+    },
+    {
+      "label": "APITestCase",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "tests_integration_test_real_playlist_e2e_py_apitestcase",
+      "community": 45,
+      "norm_label": "apitestcase"
+    },
+    {
+      "label": ".test_real_playlist_end_to_end()",
+      "file_type": "code",
+      "source_file": "tests/integration/test_real_playlist_e2e.py",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "tests_integration_test_real_playlist_e2e_testrealplayliste2e_test_real_playlist_end_to_end",
+      "community": 45,
+      "norm_label": ".test_real_playlist_end_to_end()"
     },
     {
       "label": "__init__.py",
@@ -3590,7 +3640,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain",
-      "community": 35,
+      "community": 1,
       "norm_label": "test_application_chain.py"
     },
     {
@@ -3730,7 +3780,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_flakyseparator",
-      "community": 35,
+      "community": 1,
       "norm_label": "flakyseparator"
     },
     {
@@ -3740,7 +3790,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_flakyseparator_init",
-      "community": 35,
+      "community": 1,
       "norm_label": ".__init__()"
     },
     {
@@ -3760,7 +3810,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_faketranscriber",
-      "community": 35,
+      "community": 1,
       "norm_label": "faketranscriber"
     },
     {
@@ -3770,7 +3820,7 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_faketranscriber_transcribe",
-      "community": 35,
+      "community": 1,
       "norm_label": ".transcribe()"
     },
     {
@@ -3780,7 +3830,7 @@
       "source_location": "L70",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_fakebeattracker",
-      "community": 35,
+      "community": 1,
       "norm_label": "fakebeattracker"
     },
     {
@@ -3790,7 +3840,7 @@
       "source_location": "L71",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_fakebeattracker_analyze",
-      "community": 35,
+      "community": 1,
       "norm_label": ".analyze()"
     },
     {
@@ -3800,7 +3850,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_fakedetector",
-      "community": 35,
+      "community": 1,
       "norm_label": "fakedetector"
     },
     {
@@ -3810,7 +3860,7 @@
       "source_location": "L76",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_fakedetector_detect",
-      "community": 35,
+      "community": 1,
       "norm_label": ".detect()"
     },
     {
@@ -3820,7 +3870,7 @@
       "source_location": "L80",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_brokenorinvalidllm",
-      "community": 35,
+      "community": 1,
       "norm_label": "brokenorinvalidllm"
     },
     {
@@ -3830,7 +3880,7 @@
       "source_location": "L81",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_brokenorinvalidllm_init",
-      "community": 35,
+      "community": 1,
       "norm_label": ".__init__()"
     },
     {
@@ -3840,7 +3890,7 @@
       "source_location": "L84",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_brokenorinvalidllm_review",
-      "community": 35,
+      "community": 40,
       "norm_label": ".review()"
     },
     {
@@ -3850,7 +3900,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "tests_unit_test_application_chain_testpipelinechain",
-      "community": 35,
+      "community": 1,
       "norm_label": "testpipelinechain"
     },
     {
@@ -3880,7 +3930,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo",
-      "community": 7,
+      "community": 2,
       "norm_label": "inmemoryjobrepo"
     },
     {
@@ -3890,7 +3940,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_init",
-      "community": 7,
+      "community": 2,
       "norm_label": ".__init__()"
     },
     {
@@ -3900,7 +3950,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_save",
-      "community": 7,
+      "community": 2,
       "norm_label": ".save()"
     },
     {
@@ -3910,7 +3960,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_get_by_id",
-      "community": 7,
+      "community": 2,
       "norm_label": ".get_by_id()"
     },
     {
@@ -3920,7 +3970,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_list_jobs",
-      "community": 7,
+      "community": 2,
       "norm_label": ".list_jobs()"
     },
     {
@@ -3930,7 +3980,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_next_pending",
-      "community": 7,
+      "community": 2,
       "norm_label": ".next_pending()"
     },
     {
@@ -3940,7 +3990,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "tests_unit_test_application_use_cases_inmemoryjobrepo_list_running",
-      "community": 7,
+      "community": 2,
       "norm_label": ".list_running()"
     },
     {
@@ -4370,7 +4420,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "tests_unit_test_domain_rules_testdomainrules_test_parse_submission_url_and_qwen",
-      "community": 1,
+      "community": 40,
       "norm_label": ".test_parse_submission_url_and_qwen()"
     },
     {
@@ -4380,7 +4430,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "tests_unit_test_domain_rules_testdomainrules_test_parse_submission_rejects_empty_and_bad_llm",
-      "community": 1,
+      "community": 40,
       "norm_label": ".test_parse_submission_rejects_empty_and_bad_llm()"
     },
     {
@@ -4644,10 +4694,30 @@
       "norm_label": "como executar"
     },
     {
+      "label": "Local (`.venv`)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L113",
+      "_origin": "ast",
+      "id": "readme_local_venv",
+      "community": 0,
+      "norm_label": "local (`.venv`)"
+    },
+    {
+      "label": "Docker Compose \u00fanico (GPU + volumes na raiz)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L125",
+      "_origin": "ast",
+      "id": "readme_docker_compose_\u00fanico_gpu_volumes_na_raiz",
+      "community": 0,
+      "norm_label": "docker compose unico (gpu + volumes na raiz)"
+    },
+    {
       "label": "Endpoints da API",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L132",
+      "source_location": "L144",
       "_origin": "ast",
       "id": "readme_endpoints_da_api",
       "community": 0,
@@ -4657,7 +4727,7 @@
       "label": "1. Submeter job (`POST /api/jobs/`)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L134",
+      "source_location": "L146",
       "_origin": "ast",
       "id": "readme_1_submeter_job_post_api_jobs",
       "community": 0,
@@ -4667,7 +4737,7 @@
       "label": "2. Listar hist\u00f3rico (`GET /api/jobs/`)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L158",
+      "source_location": "L170",
       "_origin": "ast",
       "id": "readme_2_listar_hist\u00f3rico_get_api_jobs",
       "community": 0,
@@ -4677,7 +4747,7 @@
       "label": "3. Detalhe do job (`GET /api/jobs/<job_id>/`)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L162",
+      "source_location": "L174",
       "_origin": "ast",
       "id": "readme_3_detalhe_do_job_get_api_jobs_job_id",
       "community": 0,
@@ -4687,7 +4757,7 @@
       "label": "4. Download de artefatos (`GET /api/tracks/<track_id>/download/<artifact>/`)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L166",
+      "source_location": "L178",
       "_origin": "ast",
       "id": "readme_4_download_de_artefatos_get_api_tracks_track_id_download_artifact",
       "community": 0,
@@ -4697,7 +4767,7 @@
       "label": "Etapas do pipeline (Worker)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L175",
+      "source_location": "L187",
       "_origin": "ast",
       "id": "readme_etapas_do_pipeline_worker",
       "community": 0,
@@ -4707,7 +4777,7 @@
       "label": "Dicion\u00e1rio de c\u00f3digos",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L192",
+      "source_location": "L204",
       "_origin": "ast",
       "id": "readme_dicion\u00e1rio_de_c\u00f3digos",
       "community": 0,
@@ -4717,7 +4787,7 @@
       "label": "Testes",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L211",
+      "source_location": "L223",
       "_origin": "ast",
       "id": "readme_testes",
       "community": 0,
@@ -4727,7 +4797,7 @@
       "label": "Estrutura do projeto",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L225",
+      "source_location": "L240",
       "_origin": "ast",
       "id": "readme_estrutura_do_projeto",
       "community": 0,
@@ -4737,7 +4807,7 @@
       "label": "Limita\u00e7\u00f5es e pend\u00eancias",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L256",
+      "source_location": "L271",
       "_origin": "ast",
       "id": "readme_limita\u00e7\u00f5es_e_pend\u00eancias",
       "community": 0,
@@ -4852,6 +4922,306 @@
       "id": "docs_prd_genovalv_drums_custom_chords_spec_04_revis\u00e3o_llm_gemma_qwen3_6_fallback_determin\u00edstico",
       "community": 10,
       "norm_label": "spec 04 \u2014 revisao llm (`gemma` / `qwen3.6`) & fallback deterministico"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_design",
+      "community": 44,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design: Docker GPU \u00danico & Teste E2E Real",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_design_design_docker_gpu_\u00fanico_teste_e2e_real",
+      "community": 44,
+      "norm_label": "design: docker gpu unico & teste e2e real"
+    },
+    {
+      "label": "Context & Constraints",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_design_context_constraints",
+      "community": 44,
+      "norm_label": "context & constraints"
+    },
+    {
+      "label": "Technical Decisions",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/design.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_design_technical_decisions",
+      "community": 44,
+      "norm_label": "technical decisions"
+    },
+    {
+      "label": "Risks & Mitigations",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/design.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_design_risks_mitigations",
+      "community": 44,
+      "norm_label": "risks & mitigations"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_proposal",
+      "community": 43,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal: Docker GPU \u00danico & Teste E2E Real com Playlist",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_proposal_proposal_docker_gpu_\u00fanico_teste_e2e_real_com_playlist",
+      "community": 43,
+      "norm_label": "proposal: docker gpu unico & teste e2e real com playlist"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_proposal_why",
+      "community": 43,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_proposal_what_changes",
+      "community": 43,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "Out of Scope",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_proposal_out_of_scope",
+      "community": 43,
+      "norm_label": "out of scope"
+    },
+    {
+      "label": "Capabilities & Impact",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_proposal_capabilities_impact",
+      "community": 43,
+      "norm_label": "capabilities & impact"
+    },
+    {
+      "label": "Success Criteria",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_proposal_success_criteria",
+      "community": 43,
+      "norm_label": "success criteria"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec",
+      "community": 42,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Delta Spec: Docker GPU \u00danico & Teste E2E Real",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_delta_spec_docker_gpu_\u00fanico_teste_e2e_real",
+      "community": 42,
+      "norm_label": "delta spec: docker gpu unico & teste e2e real"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_added_requirements",
+      "community": 42,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Execu\u00e7\u00e3o unificada em container Docker \u00fanico com GPU e volumes locais",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_requirement_execu\u00e7\u00e3o_unificada_em_container_docker_\u00fanico_com_gpu_e_volumes_locais",
+      "community": 42,
+      "norm_label": "requirement: execucao unificada em container docker unico com gpu e volumes locais"
+    },
+    {
+      "label": "Scenario: Worker processa dentro do container gravando na pasta local",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_scenario_worker_processa_dentro_do_container_gravando_na_pasta_local",
+      "community": 42,
+      "norm_label": "scenario: worker processa dentro do container gravando na pasta local"
+    },
+    {
+      "label": "Requirement: Teste E2E real opt-in com playlist",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_requirement_teste_e2e_real_opt_in_com_playlist",
+      "community": 42,
+      "norm_label": "requirement: teste e2e real opt-in com playlist"
+    },
+    {
+      "label": "Scenario: Execu\u00e7\u00e3o padr\u00e3o sem `RUN_REAL_E2E`",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_scenario_execu\u00e7\u00e3o_padr\u00e3o_sem_run_real_e2e",
+      "community": 42,
+      "norm_label": "scenario: execucao padrao sem `run_real_e2e`"
+    },
+    {
+      "label": "Scenario: Execu\u00e7\u00e3o real com playlist do YouTube",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_scenario_execu\u00e7\u00e3o_real_com_playlist_do_youtube",
+      "community": 42,
+      "norm_label": "scenario: execucao real com playlist do youtube"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_tasks",
+      "community": 41,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks: Docker GPU \u00danico & Teste E2E Real",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_tasks_tasks_docker_gpu_\u00fanico_teste_e2e_real",
+      "community": 41,
+      "norm_label": "tasks: docker gpu unico & teste e2e real"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_tasks_0_branch",
+      "community": 41,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Container \u00danico GPU (`Dockerfile`, `docker-compose.yml`, `.dockerignore`, `config/settings.py`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_tasks_1_container_\u00fanico_gpu_dockerfile_docker_compose_yml_dockerignore_config_settings_py",
+      "community": 41,
+      "norm_label": "1. container unico gpu (`dockerfile`, `docker-compose.yml`, `.dockerignore`, `config/settings.py`)"
+    },
+    {
+      "label": "1.3 Commit Grupo 1",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_tasks_1_3_commit_grupo_1",
+      "community": 41,
+      "norm_label": "1.3 commit grupo 1"
+    },
+    {
+      "label": "2. Teste E2E Real Opt-in (`tests/integration/test_real_playlist_e2e.py`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_tasks_2_teste_e2e_real_opt_in_tests_integration_test_real_playlist_e2e_py",
+      "community": 41,
+      "norm_label": "2. teste e2e real opt-in (`tests/integration/test_real_playlist_e2e.py`)"
+    },
+    {
+      "label": "2.2 Commit Grupo 2",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_tasks_2_2_commit_grupo_2",
+      "community": 41,
+      "norm_label": "2.2 commit grupo 2"
+    },
+    {
+      "label": "3. Execute Tests (Offline + Real Container)",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_tasks_3_execute_tests_offline_real_container",
+      "community": 41,
+      "norm_label": "3. execute tests (offline + real container)"
+    },
+    {
+      "label": "4. Pre-PR Checklist",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_tasks_4_pre_pr_checklist",
+      "community": 41,
+      "norm_label": "4. pre-pr checklist"
+    },
+    {
+      "label": "5. Create PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "openspec_changes_docker_e2e_integration_tasks_5_create_pr",
+      "community": 41,
+      "norm_label": "5. create pr"
     },
     {
       "label": "design.md",
@@ -13824,7 +14194,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L5",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber",
       "target": "src_domain_entities",
@@ -15276,7 +15646,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L5",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber",
       "target": "src_domain_entities_lyricword",
@@ -15286,7 +15656,7 @@
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L5",
+      "source_location": "L8",
       "weight": 0.8,
       "source": "src_infrastructure_adapters_transcriber_whispertranscriber",
       "target": "src_domain_entities_lyricword",
@@ -15298,7 +15668,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L24",
+      "source_location": "L42",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber_whispertranscriber_to_segment",
       "target": "src_domain_entities_lyricword"
@@ -15350,7 +15720,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L5",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber",
       "target": "src_domain_entities_lyricsegment",
@@ -15360,7 +15730,7 @@
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L5",
+      "source_location": "L8",
       "weight": 0.8,
       "source": "src_infrastructure_adapters_transcriber_whispertranscriber",
       "target": "src_domain_entities_lyricsegment",
@@ -15371,7 +15741,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L22",
+      "source_location": "L40",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber_whispertranscriber_to_segment",
       "target": "src_domain_entities_lyricsegment",
@@ -15382,7 +15752,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L12",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber_whispertranscriber_transcribe",
       "target": "src_domain_entities_lyricsegment",
@@ -18354,7 +18724,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L8",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber",
       "target": "src_infrastructure_adapters_transcriber_whispertranscriber",
@@ -18364,7 +18734,17 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L9",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_transcriber_whispertranscriber",
+      "target": "src_infrastructure_adapters_transcriber_whispertranscriber_decode_16k_mono",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/transcriber.py",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber_whispertranscriber",
       "target": "src_infrastructure_adapters_transcriber_whispertranscriber_init",
@@ -18374,7 +18754,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L22",
+      "source_location": "L40",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber_whispertranscriber",
       "target": "src_infrastructure_adapters_transcriber_whispertranscriber_to_segment",
@@ -18384,7 +18764,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L12",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber_whispertranscriber",
       "target": "src_infrastructure_adapters_transcriber_whispertranscriber_transcribe",
@@ -18417,7 +18797,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L12",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber_whispertranscriber_transcribe",
       "target": "src_infrastructure_adapters_transcriber_py_path",
@@ -18428,10 +18808,32 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/infrastructure/adapters/transcriber.py",
-      "source_location": "L20",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_transcriber_whispertranscriber_transcribe",
+      "target": "src_infrastructure_adapters_transcriber_whispertranscriber_decode_16k_mono",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/transcriber.py",
+      "source_location": "L24",
       "weight": 1.0,
       "source": "src_infrastructure_adapters_transcriber_whispertranscriber_transcribe",
       "target": "src_infrastructure_adapters_transcriber_whispertranscriber_to_segment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/infrastructure/adapters/transcriber.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "src_infrastructure_adapters_transcriber_whispertranscriber_decode_16k_mono",
+      "target": "src_infrastructure_adapters_transcriber_py_path",
       "confidence_score": 1.0
     },
     {
@@ -20101,7 +20503,7 @@
       "source_location": "L11",
       "weight": 1.0,
       "source": "tests_integration_test_api_and_repository_testjobsapiandrepository",
-      "target": "apitestcase",
+      "target": "tests_integration_test_api_and_repository_py_apitestcase",
       "confidence_score": 1.0
     },
     {
@@ -20122,6 +20524,36 @@
       "weight": 1.0,
       "source": "tests_integration_test_api_and_repository_testjobsapiandrepository",
       "target": "tests_integration_test_api_and_repository_testjobsapiandrepository_test_post_and_get_jobs_sqlite_history",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/test_real_playlist_e2e.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "tests_integration_test_real_playlist_e2e",
+      "target": "tests_integration_test_real_playlist_e2e_testrealplayliste2e",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/test_real_playlist_e2e.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "tests_integration_test_real_playlist_e2e_testrealplayliste2e",
+      "target": "tests_integration_test_real_playlist_e2e_py_apitestcase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/test_real_playlist_e2e.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tests_integration_test_real_playlist_e2e_testrealplayliste2e",
+      "target": "tests_integration_test_real_playlist_e2e_testrealplayliste2e_test_real_playlist_end_to_end",
       "confidence_score": 1.0
     },
     {
@@ -21648,7 +22080,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L192",
+      "source_location": "L204",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
       "target": "readme_dicion\u00e1rio_de_c\u00f3digos",
@@ -21658,7 +22090,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L132",
+      "source_location": "L144",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
       "target": "readme_endpoints_da_api",
@@ -21668,7 +22100,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L225",
+      "source_location": "L240",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
       "target": "readme_estrutura_do_projeto",
@@ -21678,7 +22110,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L175",
+      "source_location": "L187",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
       "target": "readme_etapas_do_pipeline_worker",
@@ -21698,7 +22130,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L256",
+      "source_location": "L271",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
       "target": "readme_limita\u00e7\u00f5es_e_pend\u00eancias",
@@ -21738,7 +22170,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L211",
+      "source_location": "L223",
       "weight": 1.0,
       "source": "readme_genovalv_drums_custom_chords",
       "target": "readme_testes",
@@ -21758,7 +22190,27 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L134",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "readme_como_executar",
+      "target": "readme_docker_compose_\u00fanico_gpu_volumes_na_raiz",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L113",
+      "weight": 1.0,
+      "source": "readme_como_executar",
+      "target": "readme_local_venv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L146",
       "weight": 1.0,
       "source": "readme_endpoints_da_api",
       "target": "readme_1_submeter_job_post_api_jobs",
@@ -21768,7 +22220,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L158",
+      "source_location": "L170",
       "weight": 1.0,
       "source": "readme_endpoints_da_api",
       "target": "readme_2_listar_hist\u00f3rico_get_api_jobs",
@@ -21778,7 +22230,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L162",
+      "source_location": "L174",
       "weight": 1.0,
       "source": "readme_endpoints_da_api",
       "target": "readme_3_detalhe_do_job_get_api_jobs_job_id",
@@ -21788,7 +22240,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L166",
+      "source_location": "L178",
       "weight": 1.0,
       "source": "readme_endpoints_da_api",
       "target": "readme_4_download_de_artefatos_get_api_tracks_track_id_download_artifact",
@@ -21892,6 +22344,266 @@
       "weight": 1.0,
       "source": "docs_prd_genovalv_drums_custom_chords_5_specs_funcionais_at\u00f4micas",
       "target": "docs_prd_genovalv_drums_custom_chords_spec_04_revis\u00e3o_llm_gemma_qwen3_6_fallback_determin\u00edstico",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_design",
+      "target": "openspec_changes_docker_e2e_integration_design_design_docker_gpu_\u00fanico_teste_e2e_real",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_design_design_docker_gpu_\u00fanico_teste_e2e_real",
+      "target": "openspec_changes_docker_e2e_integration_design_context_constraints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/design.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_design_design_docker_gpu_\u00fanico_teste_e2e_real",
+      "target": "openspec_changes_docker_e2e_integration_design_risks_mitigations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/design.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_design_design_docker_gpu_\u00fanico_teste_e2e_real",
+      "target": "openspec_changes_docker_e2e_integration_design_technical_decisions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_proposal",
+      "target": "openspec_changes_docker_e2e_integration_proposal_proposal_docker_gpu_\u00fanico_teste_e2e_real_com_playlist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_proposal_proposal_docker_gpu_\u00fanico_teste_e2e_real_com_playlist",
+      "target": "openspec_changes_docker_e2e_integration_proposal_capabilities_impact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_proposal_proposal_docker_gpu_\u00fanico_teste_e2e_real_com_playlist",
+      "target": "openspec_changes_docker_e2e_integration_proposal_out_of_scope",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_proposal_proposal_docker_gpu_\u00fanico_teste_e2e_real_com_playlist",
+      "target": "openspec_changes_docker_e2e_integration_proposal_success_criteria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_proposal_proposal_docker_gpu_\u00fanico_teste_e2e_real_com_playlist",
+      "target": "openspec_changes_docker_e2e_integration_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/proposal.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_proposal_proposal_docker_gpu_\u00fanico_teste_e2e_real_com_playlist",
+      "target": "openspec_changes_docker_e2e_integration_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec",
+      "target": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_delta_spec_docker_gpu_\u00fanico_teste_e2e_real",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_delta_spec_docker_gpu_\u00fanico_teste_e2e_real",
+      "target": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_added_requirements",
+      "target": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_requirement_execu\u00e7\u00e3o_unificada_em_container_docker_\u00fanico_com_gpu_e_volumes_locais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_added_requirements",
+      "target": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_requirement_teste_e2e_real_opt_in_com_playlist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_requirement_execu\u00e7\u00e3o_unificada_em_container_docker_\u00fanico_com_gpu_e_volumes_locais",
+      "target": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_scenario_worker_processa_dentro_do_container_gravando_na_pasta_local",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_requirement_teste_e2e_real_opt_in_com_playlist",
+      "target": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_scenario_execu\u00e7\u00e3o_padr\u00e3o_sem_run_real_e2e",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/specs/docker-e2e-integration/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_requirement_teste_e2e_real_opt_in_com_playlist",
+      "target": "openspec_changes_docker_e2e_integration_specs_docker_e2e_integration_spec_scenario_execu\u00e7\u00e3o_real_com_playlist_do_youtube",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_tasks",
+      "target": "openspec_changes_docker_e2e_integration_tasks_tasks_docker_gpu_\u00fanico_teste_e2e_real",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_tasks_tasks_docker_gpu_\u00fanico_teste_e2e_real",
+      "target": "openspec_changes_docker_e2e_integration_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_tasks_tasks_docker_gpu_\u00fanico_teste_e2e_real",
+      "target": "openspec_changes_docker_e2e_integration_tasks_1_container_\u00fanico_gpu_dockerfile_docker_compose_yml_dockerignore_config_settings_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_tasks_tasks_docker_gpu_\u00fanico_teste_e2e_real",
+      "target": "openspec_changes_docker_e2e_integration_tasks_2_teste_e2e_real_opt_in_tests_integration_test_real_playlist_e2e_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_tasks_tasks_docker_gpu_\u00fanico_teste_e2e_real",
+      "target": "openspec_changes_docker_e2e_integration_tasks_3_execute_tests_offline_real_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_tasks_tasks_docker_gpu_\u00fanico_teste_e2e_real",
+      "target": "openspec_changes_docker_e2e_integration_tasks_4_pre_pr_checklist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_tasks_tasks_docker_gpu_\u00fanico_teste_e2e_real",
+      "target": "openspec_changes_docker_e2e_integration_tasks_5_create_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_tasks_1_container_\u00fanico_gpu_dockerfile_docker_compose_yml_dockerignore_config_settings_py",
+      "target": "openspec_changes_docker_e2e_integration_tasks_1_3_commit_grupo_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/docker-e2e-integration/tasks.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "openspec_changes_docker_e2e_integration_tasks_2_teste_e2e_real_opt_in_tests_integration_test_real_playlist_e2e_py",
+      "target": "openspec_changes_docker_e2e_integration_tasks_2_2_commit_grupo_2",
       "confidence_score": 1.0
     },
     {
@@ -22836,5 +23548,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "c60dceccd9188c496fd398e643893f2cc0617830"
+  "built_at_commit": "c855161e4a5c239ba9682a3d831716106ecece49"
 }

@@ -1,16 +1,16 @@
-# Graph Report - pipeline-parity-and-readme  (2026-12-03)
+# Graph Report - docker-e2e-integration  (2026-12-03)
 
 ## Corpus Check
-- 75 files · ~16,351 words
+- 80 files · ~17,568 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 591 nodes · 1612 edges · 40 communities (31 shown, 9 thin omitted)
+- 628 nodes · 1646 edges · 46 communities (36 shown, 10 thin omitted)
 - Extraction: 80% EXTRACTED · 20% INFERRED · 0% AMBIGUOUS · INFERRED: 323 edges (avg confidence: 0.51)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c60dcecc`
+- Built from commit: `c855161e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -45,6 +45,12 @@
 - ._process_track
 - FakeStore
 - DemucsSeparator
+- LlmModel
+- Tasks: Docker GPU Único & Teste E2E Real
+- ADDED Requirements
+- Proposal: Docker GPU Único & Teste E2E Real com Playlist
+- Design: Docker GPU Único & Teste E2E Real
+- TestRealPlaylistE2E
 
 ## God Nodes (most connected - your core abstractions)
 1. `ProcessingJob` - 80 edges
@@ -59,8 +65,6 @@
 10. `ArtifactStore` - 27 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `InMemoryJobRepo` --uses--> `ArtifactNotReadyError`  [INFERRED]
-  tests/unit/test_application_use_cases.py → src/application/exceptions.py
 - `TestJobsApiAndRepository` --uses--> `JobStatus`  [INFERRED]
   tests/integration/test_api_and_repository.py → src/domain/entities.py
 - `FakeDownloader` --uses--> `JobStatus`  [INFERRED]
@@ -69,27 +73,29 @@
   tests/unit/test_application_use_cases.py → src/domain/entities.py
 - `FakePipeline` --uses--> `JobStatus`  [INFERRED]
   tests/unit/test_application_use_cases.py → src/domain/entities.py
+- `FakePreflight` --uses--> `JobStatus`  [INFERRED]
+  tests/unit/test_application_use_cases.py → src/domain/entities.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (40 total, 9 thin omitted)
+## Communities (46 total, 10 thin omitted)
 
 ### Community 0 - "genovalv.drums.custom.chords — Instruções para Agentes de IA"
 Cohesion: 0.07
-Nodes (26): Comandos, Convenções, Fluxo de especificação, genovalv.drums.custom.chords — Instruções para Agentes de IA, Propósito, Regras de operação, Restrições, Stack (+18 more)
+Nodes (28): Comandos, Convenções, Fluxo de especificação, genovalv.drums.custom.chords — Instruções para Agentes de IA, Propósito, Regras de operação, Restrições, Stack (+20 more)
 
 ### Community 1 - "genovalv.drums.custom.chords"
 Cohesion: 0.10
-Nodes (31): Enum, _build_annotation_line(), build_deterministic_cifra(), _codes_in_window(), extract_drum_codes(), find_bar_for_time(), is_valid_llm_review(), _resolve_col() (+23 more)
+Nodes (35): _build_annotation_line(), build_deterministic_cifra(), _codes_in_window(), extract_drum_codes(), find_bar_for_time(), is_valid_llm_review(), _resolve_col(), _split_long_segment() (+27 more)
 
 ### Community 2 - "main"
-Cohesion: 0.05
-Nodes (30): APIView, FileResponse, LookupError, Request, Response, ArtifactNotReadyError, Raised when a requested job or track does not exist., Raised when a requested artifact has not been generated yet. (+22 more)
+Cohesion: 0.07
+Nodes (16): ArtifactNotReadyError, Raised when a requested artifact has not been generated yet., DownloadArtifactUseCase, Path, DomainValidationError, Raised when input data violates domain rules., FakeDownloader, FakePathValidator (+8 more)
 
 ### Community 3 - "asgi.py"
 Cohesion: 0.11
-Nodes (16): datetime, JobStatus, utc_now(), InvalidStateTransitionError, Raised when a job attempts an invalid lifecycle state transition., CompletedState, FailedState, JobState (+8 more)
+Nodes (16): datetime, JobStatus, ProcessingJob, utc_now(), InvalidStateTransitionError, Raised when a job attempts an invalid lifecycle state transition., CompletedState, FailedState (+8 more)
 
 ### Community 6 - "wsgi.py"
 Cohesion: 0.20
@@ -97,7 +103,7 @@ Nodes (9): ADDED Requirements, Delta Spec: Pipeline Parity & README Badges, Requ
 
 ### Community 7 - "__init__.py"
 Cohesion: 0.07
-Nodes (25): APITestCase, BaseCommand, Exception, JobRepository, TrackRepository, GetJobDetailUseCase, GetJobHistoryUseCase, Any (+17 more)
+Nodes (31): APIView, BaseCommand, FileResponse, LookupError, Request, Response, Raised when a requested job or track does not exist., ResourceNotFoundError (+23 more)
 
 ### Community 8 - "ADDED Requirements"
 Cohesion: 0.13
@@ -152,27 +158,47 @@ Cohesion: 0.33
 Nodes (5): Context & Constraints, Contracts & Data Model, Design: Pipeline Parity & README Badges, Risks & Mitigations, Technical Decisions
 
 ### Community 35 - "PipelineContext"
-Cohesion: 0.08
-Nodes (36): Protocol, DetectDrumsHandler, Any, Path, SeparateVocalsHandler, TempoCompassoHandler, TranscribeHandler, _param_hash() (+28 more)
+Cohesion: 0.10
+Nodes (23): Protocol, DetectDrumsHandler, Any, Path, SeparateVocalsHandler, TempoCompassoHandler, TranscribeHandler, _param_hash() (+15 more)
 
 ### Community 36 - "._process_track"
-Cohesion: 0.09
-Nodes (14): CompletedProcess, RuntimeError, normalize_bitrate(), Path, YtDlpDownloader, FfmpegNumpyDrumDetector, Any, Path (+6 more)
+Cohesion: 0.11
+Nodes (13): CompletedProcess, RuntimeError, normalize_bitrate(), Path, YtDlpDownloader, FfmpegNumpyDrumDetector, Any, Path (+5 more)
+
+### Community 40 - "LlmModel"
+Cohesion: 0.07
+Nodes (18): Enum, Exception, JobRepository, PathValidator, PlaylistDownloader, PreflightChecker, Any, Path (+10 more)
+
+### Community 41 - "Tasks: Docker GPU Único & Teste E2E Real"
+Cohesion: 0.20
+Nodes (9): 0. Branch, 1.3 Commit Grupo 1, 1. Container Único GPU (`Dockerfile`, `docker-compose.yml`, `.dockerignore`, `config/settings.py`), 2.2 Commit Grupo 2, 2. Teste E2E Real Opt-in (`tests/integration/test_real_playlist_e2e.py`), 3. Execute Tests (Offline + Real Container), 4. Pre-PR Checklist, 5. Create PR (+1 more)
+
+### Community 42 - "ADDED Requirements"
+Cohesion: 0.25
+Nodes (7): ADDED Requirements, Delta Spec: Docker GPU Único & Teste E2E Real, Requirement: Execução unificada em container Docker único com GPU e volumes locais, Requirement: Teste E2E real opt-in com playlist, Scenario: Execução padrão sem `RUN_REAL_E2E`, Scenario: Execução real com playlist do YouTube, Scenario: Worker processa dentro do container gravando na pasta local
+
+### Community 43 - "Proposal: Docker GPU Único & Teste E2E Real com Playlist"
+Cohesion: 0.29
+Nodes (6): Capabilities & Impact, Out of Scope, Proposal: Docker GPU Único & Teste E2E Real com Playlist, Success Criteria, What Changes, Why
+
+### Community 44 - "Design: Docker GPU Único & Teste E2E Real"
+Cohesion: 0.40
+Nodes (4): Context & Constraints, Design: Docker GPU Único & Teste E2E Real, Risks & Mitigations, Technical Decisions
 
 ## Knowledge Gaps
-- **95 isolated node(s):** `Migration`, `Meta`, `Propósito`, `Stack`, `Comandos` (+90 more)
+- **113 isolated node(s):** `Migration`, `Meta`, `Propósito`, `Stack`, `Comandos` (+108 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **10 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `ProcessingJob` connect `__init__.py` to `genovalv.drums.custom.chords`, `main`, `asgi.py`, `PipelineContext`, `ArtifactStore`?**
-  _High betweenness centrality (0.101) - this node is a cross-community bridge._
-- **Why does `PipelineContext` connect `PipelineContext` to `ArtifactStore`, `FakeArtifactStore`, `genovalv.drums.custom.chords`, `__init__.py`?**
-  _High betweenness centrality (0.054) - this node is a cross-community bridge._
-- **Why does `TrackResult` connect `__init__.py` to `genovalv.drums.custom.chords`, `main`, `asgi.py`, `PipelineContext`, `ArtifactStore`?**
-  _High betweenness centrality (0.052) - this node is a cross-community bridge._
+- **Why does `ProcessingJob` connect `asgi.py` to `genovalv.drums.custom.chords`, `main`, `PipelineContext`, `__init__.py`, `LlmModel`, `ArtifactStore`?**
+  _High betweenness centrality (0.089) - this node is a cross-community bridge._
+- **Why does `PipelineContext` connect `PipelineContext` to `LlmModel`, `genovalv.drums.custom.chords`, `FakeArtifactStore`, `ArtifactStore`?**
+  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+- **Why does `TrackResult` connect `__init__.py` to `genovalv.drums.custom.chords`, `main`, `PipelineContext`, `asgi.py`, `LlmModel`, `ArtifactStore`?**
+  _High betweenness centrality (0.046) - this node is a cross-community bridge._
 - **Are the 35 inferred relationships involving `ProcessingJob` (e.g. with `ArtifactStore` and `AudioSeparator`) actually correct?**
   _`ProcessingJob` has 35 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 12 inferred relationships involving `PipelineContext` (e.g. with `DetectDrumsHandler` and `SeparateVocalsHandler`) actually correct?**

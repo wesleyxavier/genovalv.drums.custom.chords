@@ -38,5 +38,11 @@
   "36": "._process_track",
   "37": "FakeStore",
   "38": "DemucsSeparator",
-  "39": "__init__.py"
+  "39": "__init__.py",
+  "40": "LlmModel",
+  "41": "Tasks: Docker GPU Único & Teste E2E Real",
+  "42": "ADDED Requirements",
+  "43": "Proposal: Docker GPU Único & Teste E2E Real com Playlist",
+  "44": "Design: Docker GPU Único & Teste E2E Real",
+  "45": "TestRealPlaylistE2E"
 }
